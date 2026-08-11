@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>DAY 06 — Comparatives & Superlatives | Grammar Bootcamp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+/* ══════ DARK MODE (default) — deep navy + glowing green ══════ */
+:root{
+  --ink:#050B1A; --ink2:#0A1428; --surf:#0E1B33; --surf2:#16274A;
+  --line:rgba(150,195,255,.12); --line2:rgba(150,195,255,.24);
+  --txt:#E7F0FF; --sub:rgba(231,240,255,.62); --dim:rgba(231,240,255,.40);
+  --S:#5B9BFF;  --S-soft:rgba(91,155,255,.15);   /* dark blue */
+  --C:#3DFFAE;  --C-soft:rgba(61,255,174,.13);   /* glowing green */
+  --Cm:#5B9BFF; --Cm-soft:rgba(91,155,255,.15);  /* COMPARATIVE — dark blue */
+  --Sp:#3DFFAE; --Sp-soft:rgba(61,255,174,.13);  /* SUPERLATIVE — glowing green */
+  --I:#31D9E8;  --I-soft:rgba(49,217,232,.14);   /* NOTO‘G‘RI SHAKLLAR — aqua */
+  --glow-i:0 0 22px rgba(49,217,232,.28);
+  --ok:#3DFFAE; --ok-soft:rgba(61,255,174,.13);
+  --bad:#FF5C86; --bad-soft:rgba(255,92,134,.13);
+  --warn:#7FB4FF;
+  --btn-a:linear-gradient(135deg,#1E5BE0,#4A8BFF); --btn-a-t:#F2F8FF;
+  --btn-b:linear-gradient(135deg,#20E39A,#3DFFAE); --btn-b-t:#04231A;
+  --glow-c:0 0 22px rgba(61,255,174,.30);
+  --glow-s:0 0 22px rgba(91,155,255,.28);
+  --shadow:0 14px 40px rgba(0,0,0,.45);
+  --bg1:rgba(30,91,224,.16); --bg2:rgba(61,255,174,.10);
+  --disp:'Bricolage Grotesque','Trebuchet MS',system-ui,sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'JetBrains Mono','Consolas',monospace;
+  --hud:58px;
+}
+/* ══════ LIGHT MODE — same two colours, inverted ══════ */
+[data-theme="light"]{
+  --ink:#EDF3FB; --ink2:#F7FAFF; --surf:#FFFFFF; --surf2:#E4EEFB;
+  --line:rgba(8,26,56,.11); --line2:rgba(8,26,56,.20);
+  --txt:#071A38; --sub:rgba(7,26,56,.68); --dim:rgba(7,26,56,.46);
+  --S:#1544C4;  --S-soft:rgba(21,68,196,.09);
+  --C:#00996A;  --C-soft:rgba(0,153,106,.11);
+  --Cm:#1544C4; --Cm-soft:rgba(21,68,196,.09);
+  --Sp:#00996A; --Sp-soft:rgba(0,153,106,.11);
+  --I:#0A7C95;  --I-soft:rgba(10,124,149,.10);
+  --glow-i:0 6px 18px rgba(10,124,149,.20);
+  --ok:#00996A; --ok-soft:rgba(0,153,106,.11);
+  --bad:#D2214C; --bad-soft:rgba(210,33,76,.09);
+  --warn:#1544C4;
+  --btn-a:linear-gradient(135deg,#0F3AAE,#2E6BFF); --btn-a-t:#FFFFFF;
+  --btn-b:linear-gradient(135deg,#00A873,#22D69B); --btn-b-t:#04231A;
+  --glow-c:0 6px 18px rgba(0,153,106,.22);
+  --glow-s:0 6px 18px rgba(21,68,196,.20);
+  --shadow:0 12px 34px rgba(10,30,70,.12);
+  --bg1:rgba(21,68,196,.09); --bg2:rgba(0,153,106,.09);
+}
+html,body{height:100%}
+body{background:var(--ink); color:var(--txt); font-family:var(--body);
+  font-size:15px; line-height:1.6; overflow:hidden; transition:background .35s,color .35s;
+  -webkit-user-select:none; user-select:none; -webkit-tap-highlight-color:transparent}
+body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse 72% 52% at 10% -6%,var(--bg1),transparent 62%),
+             radial-gradient(ellipse 72% 56% at 92% 106%,var(--bg2),transparent 60%)}
+::-webkit-scrollbar{width:9px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--line2);border-radius:9px}
+::selection{background:var(--C);color:#04231A}
+
+/* ══ HUD ══ */
+#hud{position:fixed;top:0;left:0;right:0;height:var(--hud);z-index:60;display:none;
+  align-items:center;gap:13px;padding:0 14px;background:color-mix(in srgb,var(--ink) 88%,transparent);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;flex-shrink:0}
+.brand-mark{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--S),var(--C));color:#04231A;
+  font-family:var(--mono);font-weight:700;font-size:12px;box-shadow:var(--glow-s)}
+.brand-txt{font-family:var(--disp);font-weight:800;font-size:14px;letter-spacing:-.2px;line-height:1.1}
+.brand-txt small{display:block;font-family:var(--mono);font-weight:400;font-size:9px;
+  letter-spacing:1.3px;color:var(--dim)}
+#rail{display:flex;gap:5px;flex:1;min-width:0;overflow:hidden}
+.rail-step{flex:1;min-width:0;border-radius:20px;padding:5px 9px;font-size:10px;
+  font-family:var(--mono);letter-spacing:.4px;text-align:center;white-space:nowrap;overflow:hidden;
+  text-overflow:ellipsis;background:var(--surf);color:var(--dim);
+  border:1px solid transparent;transition:.35s}
+.rail-step.done{color:var(--ok);background:var(--ok-soft)}
+.rail-step.now{color:var(--txt);background:var(--surf2);border-color:var(--line2)}
+.hud-stats{display:flex;gap:7px;flex-shrink:0;align-items:center}
+.chip{display:flex;align-items:center;gap:5px;padding:5px 10px;border-radius:9px;
+  background:var(--surf);border:1px solid var(--line);font-family:var(--mono);font-size:11px}
+.chip b{font-weight:700}
+.chip.v{border-color:var(--bad-soft)}
+.chip .lbl{color:var(--dim);font-size:9px;letter-spacing:.6px}
+.tbtn{width:34px;height:34px;border-radius:10px;flex-shrink:0;cursor:pointer;font-size:15px;
+  background:var(--surf);border:1px solid var(--line);color:var(--txt);transition:.2s;
+  display:grid;place-items:center}
+.tbtn:hover{border-color:var(--C);box-shadow:var(--glow-c)}
+.who{display:flex;align-items:center;gap:8px;flex-shrink:0;padding-left:11px;border-left:1px solid var(--line)}
+.ava{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+  background:var(--surf2);border:1px solid var(--line2);font-family:var(--disp);font-weight:800;font-size:13px}
+.who-n{font-size:12px;font-weight:600;max-width:125px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ══ STAGE ══ */
+#stage{position:fixed;inset:0;z-index:10;overflow-y:auto;overflow-x:hidden;
+  padding:calc(var(--hud) + 26px) 20px 90px;scroll-behavior:smooth}
+#stage.nohud{padding-top:26px}
+.wrap{max-width:800px;margin:0 auto}
+
+/* ══ TYPE ══ */
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:2.4px;text-transform:uppercase;
+  color:var(--dim);margin-bottom:10px}
+h1.t{font-family:var(--disp);font-weight:800;font-size:clamp(26px,4.4vw,40px);
+  line-height:1.08;letter-spacing:-1px;margin-bottom:10px}
+h2.t{font-family:var(--disp);font-weight:800;font-size:clamp(20px,3vw,27px);
+  line-height:1.15;letter-spacing:-.6px;margin-bottom:8px}
+h3.t{font-family:var(--disp);font-weight:600;font-size:17px;letter-spacing:-.2px;margin-bottom:6px}
+.lead{color:var(--sub);font-size:15px;max-width:62ch}
+.uz{color:var(--C)}
+.tiny{font-size:12px;color:var(--dim)}
+
+/* ══ CARD ══ */
+.card{background:var(--surf);border:1px solid var(--line);border-radius:16px;
+  padding:22px;margin-bottom:14px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.card.tint-s{border-color:var(--S);background:linear-gradient(180deg,var(--S-soft),transparent 60%),var(--surf)}
+.card.tint-c{border-color:var(--C);background:linear-gradient(180deg,var(--C-soft),transparent 60%),var(--surf)}
+.rail2{position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--S) 0 50%,var(--C) 50% 100%)}
+
+/* ══ TENSE TAG ══ */
+.tag{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:20px;
+  font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.tag.s{background:var(--S-soft);color:var(--S);border:1px solid var(--S)}
+.tag.c{background:var(--C-soft);color:var(--C);border:1px solid var(--C)}
+.tag.m{background:var(--surf2);color:var(--sub);border:1px solid var(--line2)}
+.pulse{width:6px;height:6px;border-radius:50%;background:var(--C);
+  box-shadow:var(--glow-c);animation:beat 1.5s infinite}
+@keyframes beat{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.7)}}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--S);box-shadow:var(--glow-s)}
+
+/* ══ BUTTONS ══ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 24px;border-radius:11px;border:0;cursor:pointer;font-family:var(--body);
+  font-size:14px;font-weight:600;background:var(--btn-a);color:var(--btn-a-t);transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--glow-s)}
+.btn:active{transform:translateY(0)}
+.btn.c{background:var(--btn-b);color:var(--btn-b-t)}
+.btn.c:hover{box-shadow:var(--glow-c)}
+.btn.ghost{background:transparent;border:1px solid var(--line2);color:var(--txt)}
+.btn.ghost:hover{background:var(--surf2);box-shadow:none}
+.btn.sm{padding:9px 16px;font-size:12.5px}
+.btn:disabled{opacity:.32;cursor:not-allowed;transform:none;box-shadow:none}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+kbd{font-family:var(--mono);font-size:10.5px;padding:2px 7px;border-radius:6px;
+  background:var(--surf2);border:1px solid var(--line2);color:var(--sub)}
+
+/* ══ GATE ══ */
+#gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;
+  overflow-y:auto;background:var(--ink)}
+.gate-box{width:100%;max-width:430px;animation:rise .7s cubic-bezier(.2,1,.3,1)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.gate-logo{display:flex;align-items:center;gap:11px;margin-bottom:20px}
+.gl-mark{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--S),var(--C));color:#04231A;
+  font-family:var(--mono);font-weight:700;font-size:17px;box-shadow:var(--glow-c)}
+.field{margin-bottom:13px}
+.lab{display:block;font-family:var(--mono);font-size:10px;letter-spacing:1.6px;
+  text-transform:uppercase;color:var(--dim);margin-bottom:7px}
+.inp{width:100%;padding:13px 15px;border-radius:11px;background:var(--ink2);
+  border:1px solid var(--line2);color:var(--txt);font-family:var(--body);font-size:15px;
+  outline:none;transition:.2s;-webkit-user-select:text;user-select:text}
+.inp:focus{border-color:var(--C);box-shadow:var(--glow-c)}
+.inp.code{font-family:var(--mono);letter-spacing:9px;text-align:center;font-size:20px}
+.err{color:var(--bad);font-size:12.5px;min-height:18px;margin-top:8px;font-weight:500}
+.rules{list-style:none;font-size:13px;color:var(--sub)}
+.rules li{padding:7px 0 7px 26px;position:relative;border-bottom:1px solid var(--line)}
+.rules li:last-child{border:0}
+.rules li::before{content:attr(data-i);position:absolute;left:0;top:7px;
+  font-family:var(--mono);font-size:10px;color:var(--S)}
+
+/* ══ QUIZ ══ */
+.qhead{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;
+  margin-bottom:14px;flex-wrap:wrap}
+.qcount{font-family:var(--disp);font-weight:800;font-size:30px;line-height:1;letter-spacing:-1px}
+.qcount span{font-size:15px;color:var(--dim);font-weight:400}
+.bar{height:5px;border-radius:5px;background:var(--surf2);overflow:hidden;margin-bottom:20px}
+.bar>i{display:block;height:100%;border-radius:5px;
+  background:linear-gradient(90deg,var(--S),var(--C));transition:width .4s cubic-bezier(.2,1,.3,1)}
+.qtext{font-family:var(--disp);font-weight:600;font-size:clamp(19px,2.7vw,25px);
+  line-height:1.4;letter-spacing:-.3px;margin-bottom:12px}
+.blank{color:var(--S);border-bottom:2px dashed var(--S);padding:0 6px}
+.uzline{display:flex;gap:9px;align-items:flex-start;padding:11px 13px;border-radius:11px;
+  background:var(--C-soft);border:1px solid var(--C);font-size:13.5px;margin-bottom:18px}
+.uzline b{font-family:var(--mono);font-size:9px;letter-spacing:1.2px;color:var(--C);
+  flex-shrink:0;padding-top:3px}
+.opts{display:flex;flex-direction:column;gap:9px}
+.opt{display:flex;align-items:center;gap:13px;padding:14px 16px;border-radius:12px;
+  background:var(--ink2);border:1px solid var(--line);cursor:pointer;transition:.16s}
+.opt:hover{border-color:var(--line2);background:var(--surf2);transform:translateX(3px)}
+.opt-k{width:27px;height:27px;border-radius:8px;display:grid;place-items:center;flex-shrink:0;
+  background:var(--surf2);font-family:var(--mono);font-size:12px;font-weight:700;color:var(--sub)}
+.opt-t{font-size:16px;font-weight:500}
+.opt.sel{border-color:var(--C);background:var(--C-soft);box-shadow:var(--glow-c)}
+.opt.sel .opt-k{background:var(--C);color:#04231A}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.right .opt-k{background:var(--ok);color:#04231A}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .opt-k{background:var(--bad);color:#fff}
+.opt.lock{pointer-events:none}
+.why{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--ink2);
+  border:1px solid var(--line);border-left:3px solid var(--S);font-size:14px;animation:rise .3s}
+
+/* ══ LESSON ══ */
+.les p{margin-bottom:11px;color:var(--sub)}
+.les strong{color:var(--txt);font-weight:600}
+.mod-nav{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.mod-pill{padding:7px 13px;border-radius:20px;font-size:12px;cursor:pointer;
+  background:var(--surf);border:1px solid var(--line);color:var(--sub);transition:.2s}
+.mod-pill:hover{border-color:var(--line2);color:var(--txt)}
+.mod-pill.on{background:var(--surf2);border-color:var(--line2);color:var(--txt);font-weight:600}
+.mod-pill.done{color:var(--ok);border-color:var(--ok)}
+.rule-row{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);
+  align-items:flex-start;font-size:14px}
+.rule-row:last-child{border:0}
+.rk{font-family:var(--mono);font-size:10px;letter-spacing:1px;color:var(--dim);
+  width:86px;flex-shrink:0;padding-top:3px;text-transform:uppercase}
+.ex{font-family:var(--mono);font-size:13.5px;background:var(--ink2);border:1px solid var(--line);
+  border-radius:9px;padding:10px 13px;margin:8px 0;line-height:1.75}
+.ex .hi-s{color:var(--S);font-weight:700}
+.ex .hi-c{color:var(--C);font-weight:700}
+.ex .tr{color:var(--dim);font-family:var(--body);font-size:12.5px}
+.words{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.word{padding:6px 12px;border-radius:8px;font-family:var(--mono);font-size:12px}
+.word.s{background:var(--S-soft);color:var(--S);border:1px solid var(--S)}
+.word.c{background:var(--C-soft);color:var(--C);border:1px solid var(--C)}
+.mistake{padding:12px 0;border-bottom:1px dashed var(--line)}
+.mistake:last-child{border:0}
+.mline{font-family:var(--mono);font-size:13.5px;display:flex;gap:9px;align-items:flex-start;margin-bottom:5px}
+.mline.x{color:var(--bad)}
+.mline.v{color:var(--C)}
+.mline i{font-style:normal;flex-shrink:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:720px){.split{grid-template-columns:1fr}}
+.timeline{position:relative;padding:18px 0 6px;margin:14px 0}
+.tl-line{height:2px;background:var(--line2);position:relative;border-radius:2px}
+.tl-band{position:absolute;top:-9px;height:20px;border-radius:10px;
+  background:var(--C-soft);border:1px solid var(--C);box-shadow:var(--glow-c)}
+.tl-mark{position:absolute;top:-13px;width:2px;height:28px;background:var(--S);box-shadow:var(--glow-s)}
+.tl-lab{position:absolute;font-family:var(--mono);font-size:10px;white-space:nowrap}
+
+/* ══ PRACTICE ══ */
+.pitem{padding:16px 0;border-bottom:1px solid var(--line)}
+.pitem:last-child{border:0}
+.pq{font-size:15.5px;margin-bottom:9px;line-height:1.65}
+.pq .n{font-family:var(--mono);font-size:12px;color:var(--dim);margin-right:9px}
+.cue{font-family:var(--mono);font-size:12.5px;color:var(--S);
+  background:var(--S-soft);padding:2px 8px;border-radius:6px}
+.ansrow{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:9px}
+.ansrow .inp{flex:1;min-width:190px;padding:11px 14px;font-size:14.5px}
+.ansrow .inp.ok{border-color:var(--ok);background:var(--ok-soft)}
+.ansrow .inp.no{border-color:var(--bad);background:var(--bad-soft)}
+.pchoice{display:flex;flex-direction:column;gap:7px;margin-top:9px}
+.pc{padding:11px 14px;border-radius:10px;background:var(--ink2);border:1px solid var(--line);
+  cursor:pointer;font-size:14.5px;transition:.16s;display:flex;gap:11px;align-items:center}
+.pc:hover{border-color:var(--line2)}
+.pc .k{font-family:var(--mono);font-size:11px;color:var(--dim);width:16px}
+.pc.right{border-color:var(--ok);background:var(--ok-soft)}
+.pc.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.pc.lock{pointer-events:none}
+.fb{margin-top:10px;font-size:13.5px;padding:11px 14px;border-radius:10px;
+  border-left:3px solid var(--line2);background:var(--ink2)}
+.fb.ok{border-left-color:var(--ok)}
+.fb.no{border-left-color:var(--bad)}
+.fb b{color:var(--txt)}
+
+/* ══ REPORT ══ */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+@media(max-width:720px){.grid4{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:16px;
+  box-shadow:var(--shadow)}
+.stat .k{font-family:var(--mono);font-size:9.5px;letter-spacing:1.2px;text-transform:uppercase;
+  color:var(--dim);margin-bottom:7px}
+.stat .v{font-family:var(--disp);font-weight:800;font-size:30px;line-height:1;letter-spacing:-1px}
+.stat .s{font-size:11.5px;color:var(--sub);margin-top:5px}
+.gauge{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.ring{--p:0;width:128px;height:128px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;
+  background:conic-gradient(var(--C) calc(var(--p)*1%),var(--surf2) 0);box-shadow:var(--glow-c)}
+.ring i{width:104px;height:104px;border-radius:50%;background:var(--surf);display:grid;
+  place-items:center;font-family:var(--disp);font-weight:800;font-size:27px;font-style:normal}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{text-align:left;font-family:var(--mono);font-size:9.5px;letter-spacing:1.1px;
+  text-transform:uppercase;color:var(--dim);padding:9px 10px;border-bottom:1px solid var(--line2)}
+.tbl td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border:0}
+.pill{display:inline-block;padding:2px 9px;border-radius:14px;font-family:var(--mono);
+  font-size:10px;font-weight:700}
+.pill.ok{background:var(--ok-soft);color:var(--ok)}
+.pill.no{background:var(--bad-soft);color:var(--bad)}
+.rev{max-height:340px;overflow-y:auto;padding-right:6px}
+
+/* ══ LOCK / MODAL ══ */
+#lock{position:fixed;inset:0;z-index:200;display:none;place-items:center;padding:20px;
+  background:color-mix(in srgb,var(--ink) 96%,transparent);backdrop-filter:blur(8px);text-align:center}
+#lock.on{display:grid}
+.lock-box{max-width:460px;width:100%;animation:shake .5s}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-9px)}
+  40%{transform:translateX(9px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.lock-ico{font-size:44px;margin-bottom:12px}
+.cd{font-family:var(--disp);font-weight:800;font-size:58px;line-height:1;color:var(--bad);
+  letter-spacing:-2px;margin:6px 0}
+.lock-warn{background:var(--bad-soft);border:1px solid var(--bad);border-radius:12px;
+  padding:13px;font-size:13px;margin:14px 0}
+#modal{position:fixed;inset:0;z-index:150;display:none;place-items:center;padding:20px;
+  background:color-mix(in srgb,var(--ink) 92%,transparent);backdrop-filter:blur(6px);text-align:center}
+#modal.on{display:grid}
+.modal-box{max-width:520px;width:100%;background:var(--surf);border:1px solid var(--line2);
+  border-radius:18px;padding:30px;animation:rise .4s;max-height:88vh;overflow-y:auto}
+
+.fade{animation:rise .45s cubic-bezier(.2,1,.3,1)}
+
+/* ── uch bo'lim uchun ranglar ── */
+.card.tint-c{border-color:var(--Cm);background:linear-gradient(180deg,var(--Cm-soft),transparent 60%),var(--surf)}
+.card.tint-s{border-color:var(--Sp);background:linear-gradient(180deg,var(--Sp-soft),transparent 60%),var(--surf)}
+.card.tint-i{border-color:var(--I);background:linear-gradient(180deg,var(--I-soft),transparent 60%),var(--surf)}
+.tag.c{background:var(--Cm-soft);color:var(--Cm);border:1px solid var(--Cm)}
+.tag.s{background:var(--Sp-soft);color:var(--Sp);border:1px solid var(--Sp)}
+.tag.i{background:var(--I-soft);color:var(--I);border:1px solid var(--I)}
+.word.c{background:var(--Cm-soft);color:var(--Cm);border:1px solid var(--Cm)}
+.word.s{background:var(--Sp-soft);color:var(--Sp);border:1px solid var(--Sp)}
+.word.i{background:var(--I-soft);color:var(--I);border:1px solid var(--I)}
+.hi-c,.ex .hi-c{color:var(--Cm);font-weight:700}
+.hi-s,.ex .hi-s{color:var(--Sp);font-weight:700}
+.hi-i,.ex .hi-i{color:var(--I);font-weight:700}
+.spark{width:6px;height:6px;border-radius:50%;background:var(--I);box-shadow:var(--glow-i)}
+.rail2{background:linear-gradient(90deg,var(--Cm) 0 33%,var(--I) 33% 66%,var(--Sp) 66% 100%)}
+.bar>i{background:linear-gradient(90deg,var(--Cm),var(--I),var(--Sp))}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+@media(max-width:720px){.grid3{grid-template-columns:1fr}}
+@media(max-width:640px){
+  :root{--hud:52px}
+  #stage{padding-left:14px;padding-right:14px}
+  .card{padding:17px}
+  .hud-stats .lbl{display:none}
+  .who-n{display:none}
+  #rail{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media print{
+  body{background:#fff;color:#000;overflow:visible}
+  #hud,#lock,#modal,.btn-row,.noprint{display:none!important}
+  #stage{position:static;overflow:visible;padding:0}
+  .card,.stat{background:#fff;border:1px solid #ccc;color:#000;break-inside:avoid;box-shadow:none}
+  .stat .v,h1.t,h2.t{color:#000}
+}
+</style>
+</head>
+<body>
+
+<header id="hud">
+  <div class="brand">
+    <div class="brand-mark">06</div>
+    <div class="brand-txt">Grammar Bootcamp<small>COMPARATIVES · SUPERLATIVES</small></div>
+  </div>
+  <nav id="rail"></nav>
+  <div class="hud-stats">
+    <div class="chip"><span class="lbl">VAQT</span><b id="hTime">00:00</b></div>
+    <div class="chip"><span class="lbl">BALL</span><b id="hScore" style="color:var(--ok)">0</b></div>
+    <div class="chip v"><span class="lbl">BUZISH</span><b id="hViol" style="color:var(--bad)">0</b></div>
+  </div>
+  <button class="tbtn" id="themeBtn" title="Yorug'lik rejimi">☀</button>
+  <div class="who">
+    <div class="ava" id="hAva">?</div>
+    <div class="who-n" id="hName">—</div>
+  </div>
+</header>
+
+<main id="stage" class="nohud"><div class="wrap" id="app"></div></main>
+
+<div id="gate">
+  <div class="gate-box">
+    <div class="gate-logo">
+      <div class="gl-mark">06</div>
+      <div style="flex:1">
+        <div style="font-family:var(--disp);font-weight:800;font-size:20px;letter-spacing:-.5px">Grammar Bootcamp</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.6px;color:var(--dim)">DAY 06 · NAZORATLI DARS</div>
+      </div>
+      <button class="tbtn" id="themeBtn2" title="Yorug'lik rejimi">☀</button>
+    </div>
+
+    <div class="card" style="margin-bottom:12px">
+      <div class="rail2"></div>
+      <div class="eyebrow">Bugungi mavzu</div>
+      <h2 class="t" style="margin-bottom:6px">Comparatives <span style="color:var(--dim);font-weight:400">&amp;</span> Superlatives</h2>
+      <p class="tiny">taller than · the tallest · more expensive · better / the best. Dastlabki test → dars → mashq → yakuniy test.</p>
+    </div>
+
+    <div class="card">
+      <div class="field">
+        <label class="lab">To‘liq ism-familiya / Full name</label>
+        <input class="inp" id="gName" placeholder="Masalan: Ali Karimov" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="field">
+        <label class="lab">Kirish kodi / Entry code</label>
+        <input class="inp code" id="gCode" type="password" inputmode="numeric" maxlength="8" placeholder="••••">
+      </div>
+      <div class="err" id="gErr"></div>
+      <button class="btn" style="width:100%" id="gBtn">Kirish →</button>
+      <p class="tiny" style="margin-top:13px;text-align:center">Ilova to‘liq ekran rejimida ishlaydi va nazorat ostida bo‘ladi.</p>
+    </div>
+  </div>
+</div>
+
+<div id="lock">
+  <div class="lock-box">
+    <div class="lock-ico">⛔</div>
+    <h2 class="t" style="color:var(--bad)">QOIDABUZARLIK QAYD ETILDI</h2>
+    <p class="lead" style="margin:0 auto">Siz to‘liq ekran rejimidan chiqdingiz yoki boshqa oynaga o‘tdingiz. Bu harakat natijangizga yoziladi.</p>
+    <div class="cd" id="lCd">60</div>
+    <p class="tiny">soniya ichida reaktivatsiya kodini kiriting, aks holda dars yakunlanadi.</p>
+    <div class="lock-warn" id="lInfo">Jami qoidabuzarliklar: <b>1</b></div>
+    <input class="inp code" id="lCode" type="password" inputmode="numeric" maxlength="8" placeholder="••••" style="margin-bottom:10px">
+    <div class="err" id="lErr" style="text-align:center"></div>
+    <button class="btn" style="width:100%" id="lBtn">Davom ettirish</button>
+  </div>
+</div>
+
+<div id="modal"><div class="modal-box" id="modalBox"></div></div>
+
+<script>
+/* ═════════════════════════════════════════════════════════════════
+   DAY 06 · COMPARATIVES & SUPERLATIVES
+   Kod: kirish 1111 / reaktivatsiya 2222
+   t:"C" = comparative (-er / more … than) · t:"S" = superlative (the -est / the most)
+   t:"I" = noto'g'ri shakllar va as … as
+   ═════════════════════════════════════════════════════════════════ */
+const _ENTRY = atob("MTExMQ==");
+const _REACT = atob("MjIyMg==");
+
+/* ── DASTLABKI TEST (40) ─────────────────────────────────────── */
+const PRE = [
+{q:"My brother is ___ than me.",uz:"Akam mendan balandroq.",o:["tall","taller","tallest"],a:1,t:"C",w:"Qisqa sifat + -er + than → taller than."},
+{q:"This book is ___ than that one.",uz:"Bu kitob anavisidan qiziqarliroq.",o:["interesting","more interesting","most interesting"],a:1,t:"C",w:"Uzun sifat (3 bo'g'in) → more interesting than."},
+{q:"Today is ___ than yesterday.",uz:"Bugun kechagidan issiqroq.",o:["hot","hotter","hottest"],a:1,t:"C",w:"hot → hotter (oxirgi harf ikkilanadi)."},
+{q:"My bag is ___ than yours.",uz:"Mening sumkam seningkidan og'irroq.",o:["heavy","heavier","heaviest"],a:1,t:"C",w:"heavy → heavier (y → ier)."},
+{q:"This car is ___ expensive than that one.",uz:"Bu mashina anavisidan qimmatroq.",o:["more","most","much"],a:0,t:"C",w:"Uzun sifat → more expensive than."},
+{q:"She is ___ than her sister.",uz:"U opasidan yoshroq.",o:["young","younger","youngest"],a:1,t:"C",w:"young → younger + than."},
+{q:"This room is ___ than my room.",uz:"Bu xona mening xonamdan kattaroq.",o:["big","bigger","biggest"],a:1,t:"C",w:"big → bigger (g ikkilanadi)."},
+{q:"A car is ___ than a bike.",uz:"Mashina velosipeddan tezroq.",o:["fast","faster","fastest"],a:1,t:"C",w:"fast → faster + than."},
+{q:"Winter is ___ than autumn.",uz:"Qish kuzdan sovuqroq.",o:["cold","colder","coldest"],a:1,t:"C",w:"cold → colder + than."},
+{q:"This exercise is ___ difficult than the first one.",uz:"Bu mashq birinchisidan qiyinroq.",o:["more","most","much"],a:0,t:"C",w:"difficult — uzun sifat → more difficult."},
+{q:"My phone is ___ than your phone.",uz:"Mening telefonim seningkidan yangiroq.",o:["new","newer","newest"],a:1,t:"C",w:"new → newer + than."},
+{q:"The blue bag is ___ than the red one.",uz:"Ko'k sumka qizilidan arzonroq.",o:["cheap","cheaper","cheapest"],a:1,t:"C",w:"cheap → cheaper + than."},
+{q:"My sister is ___ than me at maths.",uz:"Singlim matematikada mendan kuchliroq.",o:["good","better","best"],a:1,t:"I",w:"good — noto'g'ri sifat: good → better → the best."},
+{q:"This road is ___ than that one.",uz:"Bu yo'l anavisidan uzunroq.",o:["long","longer","longest"],a:1,t:"C",w:"long → longer + than."},
+{q:"He is ___ boy in the class.",uz:"U sinfdagi eng baland bo'yli bola.",o:["taller","the tallest","most tall"],a:1,t:"S",w:"Eng — the + sifat + -est → the tallest."},
+{q:"This is ___ book in the library.",uz:"Bu kutubxonadagi eng qiziqarli kitob.",o:["the interestingest","the most interesting","more interesting"],a:1,t:"S",w:"Uzun sifat → the most interesting."},
+{q:"Tashkent is ___ city in Uzbekistan.",uz:"Toshkent O'zbekistondagi eng katta shahar.",o:["bigger","the biggest","the most big"],a:1,t:"S",w:"big → the biggest."},
+{q:"It was ___ day of my life.",uz:"Bu hayotimdagi eng baxtli kun edi.",o:["happier","the happiest","the most happy"],a:1,t:"S",w:"happy → the happiest (y → iest)."},
+{q:"Who is ___ in your family?",uz:"Oilangizdagi eng kattasi kim?",o:["older","the oldest","most old"],a:1,t:"S",w:"old → the oldest."},
+{q:"This is ___ film I have ever seen.",uz:"Bu men ko'rgan eng zerikarli film.",o:["the boringest","the most boring","more boring"],a:1,t:"S",w:"boring — uzun sifat → the most boring."},
+{q:"February is ___ month of the year.",uz:"Fevral yilning eng qisqa oyi.",o:["shorter","the shortest","the most short"],a:1,t:"S",w:"short → the shortest."},
+{q:"He is ___ player in the team.",uz:"U jamoadagi eng tez o'yinchi.",o:["faster","the fastest","the most fast"],a:1,t:"S",w:"fast → the fastest."},
+{q:"That was ___ question in the test.",uz:"Bu testdagi eng oson savol edi.",o:["easier","the easiest","the most easy"],a:1,t:"S",w:"easy → the easiest (y → iest)."},
+{q:"This is ___ hotel in the city.",uz:"Bu shahardagi eng qimmat mehmonxona.",o:["the expensivest","the most expensive","more expensive"],a:1,t:"S",w:"expensive — uzun sifat → the most expensive."},
+{q:"Everest is ___ mountain in the world.",uz:"Everest dunyodagi eng baland tog'.",o:["higher","the highest","the most high"],a:1,t:"S",w:"high → the highest."},
+{q:"This is ___ chair in the room.",uz:"Bu xonadagi eng qulay stul.",o:["the comfortablest","the most comfortable","more comfortable"],a:1,t:"S",w:"comfortable — uzun sifat → the most comfortable."},
+{q:"My English is ___ than last year.",uz:"Mening ingliz tilim o'tgan yilgidan yaxshiroq.",o:["gooder","better","the best"],a:1,t:"I",w:"good → better (gooder ❌)."},
+{q:"This film is ___ than the book.",uz:"Bu film kitobdan yomonroq.",o:["badder","worse","the worst"],a:1,t:"I",w:"bad → worse → the worst."},
+{q:"He has ___ money than me.",uz:"Uning mendan ko'proq puli bor.",o:["much","more","most"],a:1,t:"I",w:"much/many → more → the most."},
+{q:"I have ___ free time than you.",uz:"Mening sendan kamroq bo'sh vaqtim bor.",o:["little","less","least"],a:1,t:"I",w:"little → less → the least."},
+{q:"She is as tall ___ her brother.",uz:"U akasi bilan bir xil bo'yda.",o:["than","as","that"],a:1,t:"I",w:"as + sifat + as: as tall as."},
+{q:"This test isn't as difficult ___ the last one.",uz:"Bu test oxirgisichalik qiyin emas.",o:["than","as","from"],a:1,t:"I",w:"not as … as: as difficult as."},
+{q:"Ali is ___ old as Aziz.",uz:"Ali Aziz bilan tengdosh.",o:["so","as","more"],a:1,t:"I",w:"as old as — bir xillikni bildiradi."},
+{q:"He is ___ student in our class.",uz:"U sinfimizdagi eng yaxshi o'quvchi.",o:["the goodest","the best","the better"],a:1,t:"I",w:"good → better → the best."},
+{q:"Today the weather is ___ than yesterday.",uz:"Bugun ob-havo kechagidan yomonroq.",o:["worse","worst","badder"],a:0,t:"I",w:"bad → worse + than."},
+{q:"My house is ___ from school than yours.",uz:"Mening uyim seningkidan maktabdan uzoqroq.",o:["farer","further","furthest"],a:1,t:"I",w:"far → further/farther → the furthest."},
+{q:"This is ___ day of the week for me.",uz:"Bu men uchun haftaning eng yomon kuni.",o:["the baddest","the worst","the worse"],a:1,t:"I",w:"bad → worse → the worst."},
+{q:"A plane is ___ than a train.",uz:"Samolyot poyezddan tezroq.",o:["quick","quicker","quickest"],a:1,t:"C",w:"quick → quicker + than."},
+{q:"She is ___ person I know.",uz:"U men biladigan eng mehribon inson.",o:["kinder","the kindest","the most kind"],a:1,t:"S",w:"kind → the kindest."},
+{q:"My marks are ___ than my brother's.",uz:"Mening baholarim akamnikidan yaxshiroq.",o:["gooder","better","best"],a:1,t:"I",w:"good → better + than."}
+];
+
+/* ── YAKUNIY TEST (40) ───────────────────────────────────────── */
+const POST = [
+{q:"My sister is ___ than me.",uz:"Singlim mendan qisqaroq bo'yli.",o:["short","shorter","shortest"],a:1,t:"C",w:"short → shorter + than."},
+{q:"This film is ___ than that one.",uz:"Bu film anavisidan qiziqarliroq.",o:["exciting","more exciting","most exciting"],a:1,t:"C",w:"exciting — uzun sifat → more exciting than."},
+{q:"Summer is ___ than spring.",uz:"Yoz bahordan issiqroq.",o:["warm","warmer","warmest"],a:1,t:"C",w:"warm → warmer + than."},
+{q:"This box is ___ than that box.",uz:"Bu quti anavisidan og'irroq.",o:["heavy","heavier","heaviest"],a:1,t:"C",w:"heavy → heavier (y → ier)."},
+{q:"A house is ___ expensive than a flat.",uz:"Uy kvartiradan qimmatroq.",o:["more","most","much"],a:0,t:"C",w:"Uzun sifat → more expensive than."},
+{q:"He is ___ than his brother.",uz:"U akasidan katta.",o:["old","older","oldest"],a:1,t:"C",w:"old → older + than."},
+{q:"My school is ___ than your school.",uz:"Mening maktabim seningkidan kattaroq.",o:["big","bigger","biggest"],a:1,t:"C",w:"big → bigger (g ikkilanadi)."},
+{q:"A bus is ___ than a taxi.",uz:"Avtobus taksidan sekinroq.",o:["slow","slower","slowest"],a:1,t:"C",w:"slow → slower + than."},
+{q:"This bag is ___ than that one.",uz:"Bu sumka anavisidan arzonroq.",o:["cheap","cheaper","cheapest"],a:1,t:"C",w:"cheap → cheaper + than."},
+{q:"This question is ___ difficult than the first one.",uz:"Bu savol birinchisidan qiyinroq.",o:["more","most","much"],a:0,t:"C",w:"difficult — uzun sifat → more difficult."},
+{q:"Her hair is ___ than my hair.",uz:"Uning sochi meningkidan uzunroq.",o:["long","longer","longest"],a:1,t:"C",w:"long → longer + than."},
+{q:"This exercise is ___ than that one.",uz:"Bu mashq anavisidan osonroq.",o:["easy","easier","easiest"],a:1,t:"C",w:"easy → easier (y → ier)."},
+{q:"This evening is ___ than last night.",uz:"Bugun kechqurun kechagi kechadan sovuqroq.",o:["cold","colder","coldest"],a:1,t:"C",w:"cold → colder + than."},
+{q:"My new phone is ___ than the old one.",uz:"Yangi telefonim eskisidan yaxshiroq.",o:["gooder","better","best"],a:1,t:"I",w:"good → better + than."},
+{q:"She is ___ girl in the class.",uz:"U sinfdagi eng baland bo'yli qiz.",o:["taller","the tallest","most tall"],a:1,t:"S",w:"tall → the tallest."},
+{q:"This is ___ museum in the city.",uz:"Bu shahardagi eng qiziqarli muzey.",o:["the interestingest","the most interesting","more interesting"],a:1,t:"S",w:"Uzun sifat → the most interesting."},
+{q:"Samarkand is ___ city in Uzbekistan.",uz:"Samarqand O'zbekistondagi eng qadimiy shahar.",o:["older","the oldest","the most old"],a:1,t:"S",w:"old → the oldest."},
+{q:"That was ___ day of my life.",uz:"Bu hayotimdagi eng yomon kun edi.",o:["the baddest","the worst","worse"],a:1,t:"I",w:"bad → worse → the worst."},
+{q:"Who is ___ in your class?",uz:"Sinfingizdagi eng yoshi kim?",o:["younger","the youngest","most young"],a:1,t:"S",w:"young → the youngest."},
+{q:"This is ___ book I have ever read.",uz:"Bu men o'qigan eng zerikarli kitob.",o:["the boringest","the most boring","more boring"],a:1,t:"S",w:"boring — uzun sifat → the most boring."},
+{q:"January is ___ month of the year.",uz:"Yanvar yilning eng sovuq oyi.",o:["colder","the coldest","the most cold"],a:1,t:"S",w:"cold → the coldest."},
+{q:"He is ___ runner in the school.",uz:"U maktabdagi eng tez yuguruvchi.",o:["faster","the fastest","the most fast"],a:1,t:"S",w:"fast → the fastest."},
+{q:"That was ___ question in the exam.",uz:"Bu imtihondagi eng oson savol edi.",o:["easier","the easiest","the most easy"],a:1,t:"S",w:"easy → the easiest."},
+{q:"This is ___ restaurant in our street.",uz:"Bu ko'chamizdagi eng qimmat restoran.",o:["the expensivest","the most expensive","more expensive"],a:1,t:"S",w:"Uzun sifat → the most expensive."},
+{q:"The Nile is ___ river in the world.",uz:"Nil dunyodagi eng uzun daryo.",o:["longer","the longest","the most long"],a:1,t:"S",w:"long → the longest."},
+{q:"This is ___ sofa in the shop.",uz:"Bu do'kondagi eng qulay divan.",o:["the comfortablest","the most comfortable","more comfortable"],a:1,t:"S",w:"Uzun sifat → the most comfortable."},
+{q:"It was ___ day of the year.",uz:"Bu yilning eng baxtli kuni edi.",o:["happier","the happiest","the most happy"],a:1,t:"S",w:"happy → the happiest."},
+{q:"His English is ___ than mine.",uz:"Uning ingliz tili meningkidan yomonroq.",o:["badder","worse","the worst"],a:1,t:"I",w:"bad → worse + than."},
+{q:"She has ___ books than me.",uz:"Uning mendan ko'proq kitobi bor.",o:["many","more","most"],a:1,t:"I",w:"many → more → the most."},
+{q:"I have ___ money than my brother.",uz:"Mening akamdan kamroq pulim bor.",o:["little","less","least"],a:1,t:"I",w:"little → less → the least."},
+{q:"He is as strong ___ his father.",uz:"U dadasi bilan bir xil kuchli.",o:["than","as","that"],a:1,t:"I",w:"as + sifat + as: as strong as."},
+{q:"This book isn't as good ___ that one.",uz:"Bu kitob anavisichalik yaxshi emas.",o:["than","as","from"],a:1,t:"I",w:"not as … as."},
+{q:"Nodira is ___ tall as Malika.",uz:"Nodira Malika bilan bir xil bo'yda.",o:["so","as","more"],a:1,t:"I",w:"as tall as."},
+{q:"She is ___ teacher in our school.",uz:"U maktabimizdagi eng yaxshi o'qituvchi.",o:["the goodest","the best","the better"],a:1,t:"I",w:"good → better → the best."},
+{q:"The weather today is ___ than yesterday.",uz:"Bugungi ob-havo kechagidan yaxshiroq.",o:["gooder","better","best"],a:1,t:"I",w:"good → better + than."},
+{q:"My village is ___ from the city than yours.",uz:"Mening qishlog'im seningkidan shahardan uzoqroq.",o:["farer","further","furthest"],a:1,t:"I",w:"far → further → the furthest."},
+{q:"This is ___ film of the year.",uz:"Bu yilning eng yaxshi filmi.",o:["the goodest","the best","better"],a:1,t:"I",w:"good → better → the best."},
+{q:"A train is ___ than a bus.",uz:"Poyezd avtobusdan tezroq.",o:["quick","quicker","quickest"],a:1,t:"C",w:"quick → quicker + than."},
+{q:"He is ___ man in the village.",uz:"U qishloqdagi eng mehribon odam.",o:["kinder","the kindest","the most kind"],a:1,t:"S",w:"kind → the kindest."},
+{q:"My room is ___ than my brother's room.",uz:"Mening xonam akamnikidan toza.",o:["clean","cleaner","cleanest"],a:1,t:"C",w:"clean → cleaner + than."}
+];
+
+/* ── DARS MODULLARI ──────────────────────────────────────────── */
+const LESSON = [
+{
+ id:"m1", pill:"1 · Comparative", tag:"C",
+ title:"Comparative", sub:"Ikkitasini solishtirish — “…roq”",
+ html:`
+ <p><strong>Bir jumlada:</strong> <span class="uz">Ikki narsani solishtirsangiz — comparative. Oxirida deyarli har doim</span> <b class="hi-c">than</b> <span class="uz">bo'ladi.</span></p>
+
+ <h3 class="t" style="margin-top:18px">Qaysi shakl? Bo'g'inni sanang</h3>
+ <table class="tbl">
+   <tr><th>Sifat</th><th>Qoida</th><th>Misol</th></tr>
+   <tr><td class="tiny">1 bo'g'in<br><span class="tr">tall, big, fast</span></td><td><b class="hi-c">+ er</b></td><td class="tiny">tall → tall<b>er</b> than</td></tr>
+   <tr><td class="tiny">2 bo'g'in, -y bilan<br><span class="tr">easy, happy, heavy</span></td><td><b class="hi-c">y → ier</b></td><td class="tiny">easy → eas<b>ier</b> than</td></tr>
+   <tr><td class="tiny">2 va undan ko'p bo'g'in<br><span class="tr">expensive, difficult</span></td><td><b class="hi-c">more + sifat</b></td><td class="tiny"><b>more</b> expensive than</td></tr>
+ </table>
+
+ <h3 class="t" style="margin-top:20px">Yozilish qoidalari</h3>
+ <div class="rule-row"><div class="rk">+ er</div><div>tall → tall<b>er</b> · cheap → cheap<b>er</b> · fast → fast<b>er</b></div></div>
+ <div class="rule-row"><div class="rk">+ r</div><div><span class="uz">-e bilan tugasa:</span> nice → nice<b>r</b> · large → large<b>r</b></div></div>
+ <div class="rule-row"><div class="rk">2× harf</div><div><span class="uz">qisqa unli + bitta undosh:</span> big → bi<b>gger</b> · hot → ho<b>tter</b> · thin → thi<b>nner</b></div></div>
+ <div class="rule-row"><div class="rk">y → ier</div><div>easy → eas<b>ier</b> · happy → happ<b>ier</b> · heavy → heav<b>ier</b></div></div>
+
+ <h3 class="t" style="margin-top:20px">Gap tuzilishi</h3>
+ <div class="ex" style="line-height:2">
+ A + <b>is</b> + <b class="hi-c">comparative</b> + <b class="hi-c">than</b> + B<br>
+ My brother is <span class="hi-c">taller than</span> me. <span class="tr">— Akam mendan balandroq.</span><br>
+ This book is <span class="hi-c">more interesting than</span> that one.
+ </div>
+ <div class="fb"><b>Eng ko'p qilinadigan xato:</b>
+ <span style="color:var(--bad)">more taller</span> ❌ — <span class="uz">ikkalasi birga ishlatilmaydi.</span>
+ <span style="color:var(--I)">taller</span> ✅ yoki <span style="color:var(--I)">more expensive</span> ✅</div>`,
+ checks:[
+  {q:"This bag is ___ than that one.",o:["heavy","heavier","heaviest"],a:1,w:"heavy → heavier (y → ier) + than."},
+  {q:"Qaysi gap to'g'ri?",o:["This is more cheaper.","This is cheaper.","This is more cheap."],a:1,w:"cheap — qisqa sifat → cheaper (more ishlatilmaydi)."}
+ ]
+},
+{
+ id:"m2", pill:"2 · Superlative", tag:"S",
+ title:"Superlative", sub:"Eng … — uch va undan ko'pini solishtirish",
+ html:`
+ <p><strong>Bir jumlada:</strong> <span class="uz">“Eng …” deganda superlative ishlatiladi va oldida deyarli har doim</span> <b class="hi-s">the</b> <span class="uz">bo'ladi.</span></p>
+
+ <table class="tbl">
+   <tr><th>Sifat</th><th>Qoida</th><th>Misol</th></tr>
+   <tr><td class="tiny">1 bo'g'in</td><td><b class="hi-s">the + est</b></td><td class="tiny">tall → <b>the</b> tall<b>est</b></td></tr>
+   <tr><td class="tiny">2 bo'g'in, -y bilan</td><td><b class="hi-s">the + iest</b></td><td class="tiny">easy → <b>the</b> eas<b>iest</b></td></tr>
+   <tr><td class="tiny">2 va undan ko'p bo'g'in</td><td><b class="hi-s">the most + sifat</b></td><td class="tiny"><b>the most</b> expensive</td></tr>
+ </table>
+
+ <h3 class="t" style="margin-top:20px">Yonma-yon solishtiring</h3>
+ <div class="split">
+  <div class="card tint-c" style="margin:0">
+   <span class="tag c"><span class="dot"></span>Comparative</span>
+   <div class="ex" style="margin-top:10px">Ali is <span class="hi-c">taller than</span> Aziz.<br><span class="tr">Ikki kishi solishtirilyapti.</span></div>
+  </div>
+  <div class="card tint-s" style="margin:0">
+   <span class="tag s"><span class="pulse"></span>Superlative</span>
+   <div class="ex" style="margin-top:10px">Ali is <span class="hi-s">the tallest</span> in the class.<br><span class="tr">Butun sinf ichida eng balandi.</span></div>
+  </div>
+ </div>
+
+ <h3 class="t" style="margin-top:20px">Keyin nima keladi?</h3>
+ <div class="rule-row"><div class="rk">in</div><div><span class="uz">joy yoki guruh bilan:</span><div class="ex" style="margin:6px 0 0">the biggest city <b>in</b> Uzbekistan · the best student <b>in</b> the class</div></div></div>
+ <div class="rule-row"><div class="rk">of</div><div><span class="uz">vaqt yoki miqdor bilan:</span><div class="ex" style="margin:6px 0 0">the happiest day <b>of</b> my life · the best <b>of</b> all</div></div></div>
+ <div class="fb"><b>the ni unutmang:</b> <span style="color:var(--bad)">He is tallest boy</span> ❌ → <span style="color:var(--I)">He is <b>the</b> tallest boy</span> ✅</div>`,
+ checks:[
+  {q:"Everest is ___ mountain in the world.",o:["higher","the highest","the most high"],a:1,w:"high → the highest."},
+  {q:"This is ___ hotel in the city.",o:["the expensivest","the most expensive","more expensive"],a:1,w:"Uzun sifat → the most expensive."}
+ ]
+},
+{
+ id:"m3", pill:"3 · Noto'g'ri shakllar", tag:"I",
+ title:"Irregular + as … as", sub:"good/better/best va bir xillikni bildirish",
+ html:`
+ <p><span class="uz">Bir nechta sifat qoidaga bo'ysunmaydi — ularni yodlash kerak.</span></p>
+ <table class="tbl">
+   <tr><th>Sifat</th><th>Comparative</th><th>Superlative</th></tr>
+   <tr><td><b>good</b> <span class="tr">yaxshi</span></td><td class="hi-i">better</td><td class="hi-i">the best</td></tr>
+   <tr><td><b>bad</b> <span class="tr">yomon</span></td><td class="hi-i">worse</td><td class="hi-i">the worst</td></tr>
+   <tr><td><b>far</b> <span class="tr">uzoq</span></td><td class="hi-i">further / farther</td><td class="hi-i">the furthest</td></tr>
+   <tr><td><b>many / much</b> <span class="tr">ko'p</span></td><td class="hi-i">more</td><td class="hi-i">the most</td></tr>
+   <tr><td><b>little</b> <span class="tr">oz</span></td><td class="hi-i">less</td><td class="hi-i">the least</td></tr>
+ </table>
+ <div class="fb" style="margin-top:12px"><span style="color:var(--bad)">gooder · more good · baddest · more better</span> ❌ —
+ <span class="uz">bunday shakllar yo'q.</span></div>
+
+ <h3 class="t" style="margin-top:20px">as … as — bir xillik</h3>
+ <div class="ex" style="line-height:2">
+ <b class="hi-i">as</b> + sifat + <b class="hi-i">as</b> → <span class="uz">bir xil ekanini bildiradi</span><br>
+ Ali is <span class="hi-i">as tall as</span> Aziz. <span class="tr">— Ali Aziz bilan bir xil bo'yda.</span><br>
+ <b>not as … as</b> → <span class="uz">…chalik emas</span><br>
+ This test isn't <span class="hi-i">as difficult as</span> the last one. <span class="tr">— Bu test oxirgisichalik qiyin emas.</span>
+ </div>
+ <div class="fb"><b>Diqqat:</b> <span class="uz">as … as orasida sifat O'ZGARMAYDI — asosiy shaklda qoladi.</span><br>
+ <span style="color:var(--bad)">as taller as</span> ❌ → <span style="color:var(--I)">as tall as</span> ✅</div>`,
+ checks:[
+  {q:"My English is ___ than last year.",o:["gooder","better","more good"],a:1,w:"good → better (gooder va more good yo'q)."},
+  {q:"She is as tall ___ her sister.",o:["than","as","that"],a:1,w:"as + sifat + as."}
+ ]
+},
+{
+ id:"m4", pill:"4 · Ko'p xatolar", tag:"M",
+ title:"Common Mistakes", sub:"6 ta eng ko'p uchraydigan xato",
+ html:`
+ <div class="mistake">
+  <div class="mline x"><i>❌</i> My brother is more taller than me.</div>
+  <div class="mline v"><i>✔️</i> My brother is <b>taller</b> than me. <span class="tr">— -er va more birga ishlatilmaydi.</span></div>
+ </div>
+ <div class="mistake">
+  <div class="mline x"><i>❌</i> He is the most tallest boy.</div>
+  <div class="mline v"><i>✔️</i> He is <b>the tallest</b> boy. <span class="tr">— the most va -est birga kelmaydi.</span></div>
+ </div>
+ <div class="mistake">
+  <div class="mline x"><i>❌</i> This book is more good than that one.</div>
+  <div class="mline v"><i>✔️</i> This book is <b>better</b> than that one. <span class="tr">— good → better.</span></div>
+ </div>
+ <div class="mistake">
+  <div class="mline x"><i>❌</i> She is taller then me.</div>
+  <div class="mline v"><i>✔️</i> She is taller <b>than</b> me. <span class="tr">— than = dan; then = keyin.</span></div>
+ </div>
+ <div class="mistake">
+  <div class="mline x"><i>❌</i> Tashkent is biggest city in Uzbekistan.</div>
+  <div class="mline v"><i>✔️</i> Tashkent is <b>the</b> biggest city. <span class="tr">— superlative oldidan the.</span></div>
+ </div>
+ <div class="mistake">
+  <div class="mline x"><i>❌</i> This car is expensiver than that one.</div>
+  <div class="mline v"><i>✔️</i> This car is <b>more expensive</b> than that one. <span class="tr">— uzun sifatga -er qo'shilmaydi.</span></div>
+ </div>
+
+ <h3 class="t" style="margin-top:20px">Hammasi bitta jadvalda</h3>
+ <table class="tbl">
+   <tr><th>Sifat</th><th>Comparative</th><th>Superlative</th></tr>
+   <tr><td>tall</td><td class="hi-c">taller than</td><td class="hi-s">the tallest</td></tr>
+   <tr><td>big</td><td class="hi-c">bigger than</td><td class="hi-s">the biggest</td></tr>
+   <tr><td>easy</td><td class="hi-c">easier than</td><td class="hi-s">the easiest</td></tr>
+   <tr><td>expensive</td><td class="hi-c">more expensive than</td><td class="hi-s">the most expensive</td></tr>
+   <tr><td>good</td><td class="hi-i">better than</td><td class="hi-i">the best</td></tr>
+   <tr><td>bad</td><td class="hi-i">worse than</td><td class="hi-i">the worst</td></tr>
+ </table>
+
+ <div class="fb" style="margin-top:18px"><b>👉 Uchta qoidani yodda saqlang:</b><br>
+ 1. <span class="uz">Ikkitasi solishtirilsa —</span> <b>-er / more … than</b><br>
+ 2. <span class="uz">Eng … bo'lsa —</span> <b>the -est / the most</b><br>
+ 3. <span class="uz">good va bad —</span> <b>better/the best</b>, <b>worse/the worst</b></div>`,
+ checks:[
+  {q:"Qaysi gap to'g'ri?",o:["He is more taller than me.","He is taller than me.","He is taller then me."],a:1,w:"more + -er birga kelmaydi; than (then emas)."},
+  {q:"Qaysi gap to'g'ri?",o:["It is the most easiest test.","It is the easiest test.","It is easiest test."],a:1,w:"the + easiest (the most bilan birga emas)."}
+ ]
+}
+];
+
+/* ── MASHQ BLOKLARI (Worksheet 1 & 2, Parts A–F) ─────────────── */
+const PRACTICE = [
+{id:"t1", name:"WORKSHEET 1", uz:"Comparatives & Superlatives — 40 ta topshiriq", parts:[
+ {t:"Part A — Comparative shaklini yozing", uz:"Qavsdagi sifatni comparative shaklga qo'ying", items:[
+  {k:"fill",n:1,q:"My brother is ____ than me.",cue:"tall",ans:["taller"],w:"tall → taller."},
+  {k:"fill",n:2,q:"This box is ____ than that one.",cue:"heavy",ans:["heavier"],w:"heavy → heavier (y → ier)."},
+  {k:"fill",n:3,q:"Today is ____ than yesterday.",cue:"hot",ans:["hotter"],w:"hot → hotter (t ikkilanadi)."},
+  {k:"fill",n:4,q:"This hotel is ____ than that one.",cue:"expensive",ans:["more expensive"],w:"Uzun sifat → more expensive."},
+  {k:"fill",n:5,q:"A car is ____ than a bike.",cue:"fast",ans:["faster"],w:"fast → faster."},
+  {k:"fill",n:6,q:"This room is ____ than my room.",cue:"big",ans:["bigger"],w:"big → bigger (g ikkilanadi)."},
+  {k:"fill",n:7,q:"This exercise is ____ than the first one.",cue:"easy",ans:["easier"],w:"easy → easier."},
+  {k:"fill",n:8,q:"My phone is ____ than yours.",cue:"new",ans:["newer"],w:"new → newer."},
+  {k:"fill",n:9,q:"This chair is ____ than that one.",cue:"comfortable",ans:["more comfortable"],w:"Uzun sifat → more comfortable."},
+  {k:"fill",n:10,q:"Winter is ____ than autumn.",cue:"cold",ans:["colder"],w:"cold → colder."}
+ ]},
+ {t:"Part B — Superlative shaklini yozing", uz:"the bilan birga yozing", items:[
+  {k:"fill",n:11,q:"He is ____ boy in the class.",cue:"tall",ans:["the tallest"],w:"the + tallest."},
+  {k:"fill",n:12,q:"Tashkent is ____ city in Uzbekistan.",cue:"big",ans:["the biggest"],w:"the + biggest."},
+  {k:"fill",n:13,q:"This is ____ film I have ever seen.",cue:"boring",ans:["the most boring"],w:"Uzun sifat → the most boring."},
+  {k:"fill",n:14,q:"It was ____ day of my life.",cue:"happy",ans:["the happiest"],w:"happy → the happiest."},
+  {k:"fill",n:15,q:"February is ____ month of the year.",cue:"short",ans:["the shortest"],w:"the + shortest."}
+ ]},
+ {t:"Part C — Qaysi gap to'g'ri?", uz:"To'g'ri variantni tanlang", items:[
+  {k:"choice",n:16,q:"Qaysi gap to'g'ri?",o:["He is more taller than me.","He is taller than me.","He is more tall than me."],a:1,w:"more va -er birga ishlatilmaydi."},
+  {k:"choice",n:17,q:"Qaysi gap to'g'ri?",o:["She is the most tallest.","She is the tallest.","She is tallest."],a:1,w:"the + tallest (the most bilan emas)."},
+  {k:"choice",n:18,q:"Qaysi gap to'g'ri?",o:["This is more good than that.","This is better than that.","This is gooder than that."],a:1,w:"good → better."},
+  {k:"choice",n:19,q:"Qaysi gap to'g'ri?",o:["He is taller then me.","He is taller than me.","He is taller as me."],a:1,w:"than = dan; then = keyin."},
+  {k:"choice",n:20,q:"Qaysi gap to'g'ri?",o:["It is expensiver.","It is more expensive.","It is more expensiver."],a:1,w:"Uzun sifat → more expensive."}
+ ]},
+ {t:"Part D — Aralash", uz:"Comparative yoki superlative?", items:[
+  {k:"fill",n:21,q:"My sister is ____ than me. (young)",cue:"comparative",ans:["younger"],w:"than bor → comparative: younger."},
+  {k:"fill",n:22,q:"He is ____ student in the class. (good)",cue:"superlative",ans:["the best"],w:"good → the best."},
+  {k:"fill",n:23,q:"This road is ____ than that one. (long)",cue:"comparative",ans:["longer"],w:"long → longer."},
+  {k:"fill",n:24,q:"Everest is ____ mountain in the world. (high)",cue:"superlative",ans:["the highest"],w:"the + highest."},
+  {k:"fill",n:25,q:"The weather today is ____ than yesterday. (bad)",cue:"comparative",ans:["worse"],w:"bad → worse."},
+  {k:"fill",n:26,q:"This is ____ question in the test. (easy)",cue:"superlative",ans:["the easiest"],w:"the + easiest."},
+  {k:"fill",n:27,q:"A plane is ____ than a train. (quick)",cue:"comparative",ans:["quicker"],w:"quick → quicker."},
+  {k:"fill",n:28,q:"That was ____ day of my life. (bad)",cue:"superlative",ans:["the worst"],w:"bad → the worst."},
+  {k:"fill",n:29,q:"She has ____ books than me. (many)",cue:"comparative",ans:["more"],w:"many → more."},
+  {k:"fill",n:30,q:"He is ____ player in the team. (fast)",cue:"superlative",ans:["the fastest"],w:"the + fastest."}
+ ]},
+ {t:"Part E — Xatoni toping", uz:"To'g'ri gapni to'liq yozing", items:[
+  {k:"fix",n:31,q:"My brother is more taller than me.",ans:["my brother is taller than me"],w:"more va -er birga kelmaydi."},
+  {k:"fix",n:32,q:"He is the most tallest boy.",ans:["he is the tallest boy"],w:"the most va -est birga kelmaydi."},
+  {k:"fix",n:33,q:"This book is more good than that one.",ans:["this book is better than that one"],w:"good → better."},
+  {k:"fix",n:34,q:"Tashkent is biggest city in Uzbekistan.",ans:["tashkent is the biggest city in uzbekistan"],w:"Superlative oldidan the."},
+  {k:"fix",n:35,q:"She is taller then me.",ans:["she is taller than me"],w:"than (then emas)."}
+ ]},
+ {t:"Part F — as … as", uz:"Bo'sh joyni to'ldiring", items:[
+  {k:"fill",n:36,q:"Ali is as tall ____ Aziz.",cue:"as / than",ans:["as"],w:"as + sifat + as."},
+  {k:"fill",n:37,q:"This test isn't ____ difficult as the last one.",cue:"as / more",ans:["as"],w:"not as … as."},
+  {k:"fill",n:38,q:"She is as ____ as her sister. (tall)",cue:"sifat asosiy shaklda",ans:["tall"],w:"as orasida sifat o'zgarmaydi: as tall as."},
+  {k:"fill",n:39,q:"My bag isn't as ____ as yours. (heavy)",cue:"sifat asosiy shaklda",ans:["heavy"],w:"as heavy as — sifat o'zgarmaydi."},
+  {k:"fill",n:40,q:"He is ____ old as his brother.",cue:"as / more",ans:["as"],w:"as old as."}
+ ]}
+]},
+{id:"t2", name:"WORKSHEET 2", uz:"Mixed & trickier — 40 ta topshiriq", parts:[
+ {t:"Part A — Comparative", uz:"Qavsdagi sifatni comparative shaklga qo'ying", items:[
+  {k:"fill",n:1,q:"My sister is ____ than me.",cue:"short",ans:["shorter"],w:"short → shorter."},
+  {k:"fill",n:2,q:"This film is ____ than that one.",cue:"exciting",ans:["more exciting"],w:"Uzun sifat → more exciting."},
+  {k:"fill",n:3,q:"Summer is ____ than spring.",cue:"warm",ans:["warmer"],w:"warm → warmer."},
+  {k:"fill",n:4,q:"A house is ____ than a flat.",cue:"expensive",ans:["more expensive"],w:"Uzun sifat → more expensive."},
+  {k:"fill",n:5,q:"This bag is ____ than that one.",cue:"cheap",ans:["cheaper"],w:"cheap → cheaper."},
+  {k:"fill",n:6,q:"Her hair is ____ than mine.",cue:"long",ans:["longer"],w:"long → longer."},
+  {k:"fill",n:7,q:"This question is ____ than the first one.",cue:"difficult",ans:["more difficult"],w:"Uzun sifat → more difficult."},
+  {k:"fill",n:8,q:"A bus is ____ than a taxi.",cue:"slow",ans:["slower"],w:"slow → slower."},
+  {k:"fill",n:9,q:"My room is ____ than my brother's room.",cue:"clean",ans:["cleaner"],w:"clean → cleaner."},
+  {k:"fill",n:10,q:"This exercise is ____ than that one.",cue:"easy",ans:["easier"],w:"easy → easier."}
+ ]},
+ {t:"Part B — Superlative", uz:"the bilan birga yozing", items:[
+  {k:"fill",n:11,q:"She is ____ girl in the class.",cue:"tall",ans:["the tallest"],w:"the + tallest."},
+  {k:"fill",n:12,q:"Samarkand is ____ city in Uzbekistan.",cue:"old",ans:["the oldest"],w:"the + oldest."},
+  {k:"fill",n:13,q:"This is ____ museum in the city.",cue:"interesting",ans:["the most interesting"],w:"Uzun sifat → the most interesting."},
+  {k:"fill",n:14,q:"January is ____ month of the year.",cue:"cold",ans:["the coldest"],w:"the + coldest."},
+  {k:"fill",n:15,q:"The Nile is ____ river in the world.",cue:"long",ans:["the longest"],w:"the + longest."}
+ ]},
+ {t:"Part C — Xatoni toping", uz:"To'g'ri gapni to'liq yozing", items:[
+  {k:"fix",n:16,q:"This car is expensiver than that one.",ans:["this car is more expensive than that one"],w:"Uzun sifatga -er qo'shilmaydi."},
+  {k:"fix",n:17,q:"He is the most best student.",ans:["he is the best student"],w:"the most va best birga kelmaydi."},
+  {k:"fix",n:18,q:"The weather is more bad than yesterday.",ans:["the weather is worse than yesterday"],w:"bad → worse."},
+  {k:"fix",n:19,q:"She is as taller as her sister.",ans:["she is as tall as her sister"],w:"as orasida sifat o'zgarmaydi."},
+  {k:"fix",n:20,q:"This is most easy question.",ans:["this is the easiest question"],w:"the + easiest."}
+ ]},
+ {t:"Part D — Aralash", uz:"Comparative yoki superlative?", items:[
+  {k:"fill",n:21,q:"He is ____ than his brother. (old)",cue:"comparative",ans:["older"],w:"than bor → older."},
+  {k:"fill",n:22,q:"She is ____ teacher in our school. (good)",cue:"superlative",ans:["the best"],w:"good → the best."},
+  {k:"fill",n:23,q:"My marks are ____ than last year. (good)",cue:"comparative",ans:["better"],w:"good → better."},
+  {k:"fill",n:24,q:"That was ____ film of the year. (bad)",cue:"superlative",ans:["the worst"],w:"bad → the worst."},
+  {k:"fill",n:25,q:"This box is ____ than that one. (heavy)",cue:"comparative",ans:["heavier"],w:"heavy → heavier."},
+  {k:"fill",n:26,q:"He is ____ runner in the school. (fast)",cue:"superlative",ans:["the fastest"],w:"the + fastest."},
+  {k:"fill",n:27,q:"I have ____ free time than you. (little)",cue:"comparative",ans:["less"],w:"little → less."},
+  {k:"fill",n:28,q:"This is ____ sofa in the shop. (comfortable)",cue:"superlative",ans:["the most comfortable"],w:"the most comfortable."},
+  {k:"fill",n:29,q:"My village is ____ from the city than yours. (far)",cue:"comparative",ans:["further","farther"],w:"far → further/farther."},
+  {k:"fill",n:30,q:"She is ____ person I know. (kind)",cue:"superlative",ans:["the kindest"],w:"the + kindest."}
+ ]},
+ {t:"Part E — Noto'g'ri shakllar", uz:"To'g'ri shaklni yozing", items:[
+  {k:"fill",n:31,q:"good → ____ → the best",cue:"comparative",ans:["better"],w:"good → better → the best."},
+  {k:"fill",n:32,q:"bad → worse → ____",cue:"superlative",ans:["the worst","worst"],w:"bad → worse → the worst."},
+  {k:"fill",n:33,q:"many → ____ → the most",cue:"comparative",ans:["more"],w:"many → more → the most."},
+  {k:"fill",n:34,q:"little → ____ → the least",cue:"comparative",ans:["less"],w:"little → less → the least."},
+  {k:"fill",n:35,q:"far → ____ → the furthest",cue:"comparative",ans:["further","farther"],w:"far → further → the furthest."}
+ ]},
+ {t:"Part F — Qaysi gap to'g'ri?", uz:"To'g'ri variantni tanlang", items:[
+  {k:"choice",n:36,q:"Qaysi gap to'g'ri?",o:["This is the most cheapest.","This is the cheapest.","This is cheapest."],a:1,w:"the + cheapest."},
+  {k:"choice",n:37,q:"Qaysi gap to'g'ri?",o:["He is as strong as his father.","He is as stronger as his father.","He is as strong than his father."],a:0,w:"as + asosiy shakl + as."},
+  {k:"choice",n:38,q:"Qaysi gap to'g'ri?",o:["My English is gooder now.","My English is better now.","My English is more good now."],a:1,w:"good → better."},
+  {k:"choice",n:39,q:"Qaysi gap to'g'ri?",o:["It is the baddest day.","It is the worst day.","It is the worse day."],a:1,w:"bad → the worst."},
+  {k:"choice",n:40,q:"Qaysi gap to'g'ri?",o:["She has more money than me.","She has much money than me.","She has most money than me."],a:0,w:"much/many → more … than."}
+ ]}
+]}
+];
+/* ═══════════════ HOLAT / STATE ═══════════════ */
+const STAGES=["KIRISH","TEST 1","DARS","MASHQ","TEST 2","NATIJA"];
+const S={
+  theme:"dark",
+  name:"", stage:0, secs:0, timer:null, armed:false, violActive:false,
+  violations:0, vlog:[], terminated:false, started:null, finished:false,
+  pre :{i:0, ans:[], done:false},
+  post:{i:0, ans:[], done:false},
+  learn:{m:0, done:[false,false,false,false], checks:{}},
+  prac:{pi:0, res:{}, tried:{}, right:0, total:0}
+};
+const $=id=>document.getElementById(id);
+const app=()=>$("app");
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+
+function norm(s){
+  return String(s).toLowerCase()
+    .replace(/[\u2018\u2019\u02BC`]/g,"'")
+    .replace(/\s+do not\s+/g," don't ").replace(/^do not\s+/,"don't ")
+    .replace(/\s+does not\s+/g," doesn't ").replace(/\s+is not\s+/g," isn't ")
+    .replace(/\s+are not\s+/g," aren't ")
+    .replace(/[.,!?;:"()]/g,"")
+    .replace(/\s+/g," ").trim();
+}
+function match(input,list){const n=norm(input);return list.some(a=>norm(a)===n);}
+
+/* Javob to'liq gap sifatida yozilgan bo'lsa ham qabul qilinadi:
+   "goes" ham, "She usually goes to work by bus." ham to'g'ri hisoblanadi. */
+function matchItem(input,it){
+  if(match(input,it.ans)) return true;
+  if(!it.q || !/_{2,}/.test(it.q)) return false;
+  const v=norm(input);
+  const blanks=(it.q.match(/_{2,}/g)||[]).length;
+  for(const a of it.ans){
+    if(blanks===1){
+      if(norm(it.q.replace(/_{2,}/,a))===v) return true;
+    } else {
+      /* bir nechta bo'sh joy: javobdagi so'zlarni ketma-ket qo'yamiz */
+      const parts=a.split(/\s*\/\s*/);
+      if(parts.length===blanks){
+        let k=0;
+        if(norm(it.q.replace(/_{2,}/g,()=>parts[k++]))===v) return true;
+      }
+    }
+  }
+  return false;
+}
+
+function fmt(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");}
+function pct(a,b){return b?Math.round(a/b*100):0;}
+function totalScore(){
+  return S.pre.ans.filter(x=>x&&x.ok).length + S.post.ans.filter(x=>x&&x.ok).length + S.prac.right;
+}
+
+/* ═══════════════ MAVZU (yorug'/qorong'i) ═══════════════ */
+function setTheme(t){
+  S.theme=t;
+  document.documentElement.setAttribute("data-theme",t);
+  const ic = t==="dark" ? "\u2600" : "\u263E";
+  const tt = t==="dark" ? "Yorug'lik rejimiga o'tish" : "Qorong'i rejimga o'tish";
+  ["themeBtn","themeBtn2"].forEach(id=>{const b=$(id); if(b){b.textContent=ic;b.title=tt;}});
+}
+["themeBtn","themeBtn2"].forEach(id=>{
+  const b=document.getElementById(id);
+  if(b)b.onclick=()=>setTheme(S.theme==="dark"?"light":"dark");
+});
+
+/* ═══════════════ HUD ═══════════════ */
+function drawRail(){
+  $("rail").innerHTML=STAGES.map((s,i)=>
+    `<div class="rail-step ${i<S.stage?"done":i===S.stage?"now":""}">${i<S.stage?"✓ ":""}${s}</div>`).join("");
+}
+function hud(){
+  $("hTime").textContent=fmt(S.secs);
+  $("hScore").textContent=totalScore();
+  $("hViol").textContent=S.violations;
+  drawRail();
+}
+function go(stage){ S.stage=stage; hud(); $("stage").scrollTop=0; }
+
+/* ═══════════════ TIMER ═══════════════ */
+function startTimer(){
+  clearInterval(S.timer);
+  S.timer=setInterval(()=>{
+    if(S.armed && !S.violActive && !S.finished){ S.secs++; $("hTime").textContent=fmt(S.secs); }
+  },1000);
+}
+
+/* ═══════════════ PROCTORING ═══════════════ */
+function fsOn(){
+  const el=document.documentElement;
+  const r=el.requestFullscreen?el.requestFullscreen():
+          el.webkitRequestFullscreen?el.webkitRequestFullscreen():
+          el.msRequestFullscreen?el.msRequestFullscreen():null;
+  if(r&&r.catch)r.catch(()=>{});
+}
+function isFS(){return !!(document.fullscreenElement||document.webkitFullscreenElement||document.msFullscreenElement);}
+
+function arm(){ fsOn(); setTimeout(()=>{S.armed=true;},900); }
+
+function violation(reason){
+  if(!S.armed||S.violActive||S.finished)return;
+  S.violActive=true; S.violations++;
+  S.vlog.push({n:S.violations,r:reason,t:fmt(S.secs),st:STAGES[S.stage]});
+  hud();
+  $("lInfo").innerHTML="Sabab: <b>"+reason+"</b> · Jami qoidabuzarliklar: <b>"+S.violations+"</b>";
+  $("lCode").value=""; $("lErr").textContent="";
+  $("lock").classList.add("on");
+  let cd=60; $("lCd").textContent=cd;
+  clearInterval(S._cd);
+  S._cd=setInterval(()=>{
+    cd--; $("lCd").textContent=cd;
+    if(cd<=0){ clearInterval(S._cd); S.terminated=true; closeLock(); finish(); }
+  },1000);
+  setTimeout(()=>$("lCode").focus(),120);
+}
+function closeLock(){ clearInterval(S._cd); $("lock").classList.remove("on"); S.violActive=false; }
+
+$("lBtn").onclick=()=>{
+  if($("lCode").value.trim()===_REACT){ closeLock(); fsOn(); }
+  else { $("lErr").textContent="✕ Noto'g'ri reaktivatsiya kodi. O'qituvchidan so'rang."; $("lCode").value=""; }
+};
+$("lCode").addEventListener("keydown",e=>{if(e.key==="Enter")$("lBtn").click();});
+
+document.addEventListener("fullscreenchange",()=>{ if(S.armed&&!isFS())violation("To'liq ekrandan chiqish"); });
+document.addEventListener("webkitfullscreenchange",()=>{ if(S.armed&&!isFS())violation("To'liq ekrandan chiqish"); });
+document.addEventListener("visibilitychange",()=>{ if(document.hidden)violation("Boshqa oyna/ilovaga o'tish"); });
+window.addEventListener("blur",()=>{ setTimeout(()=>{ if(!document.hasFocus())violation("Oynadan fokus yo'qolishi"); },220); });
+
+document.addEventListener("keydown",e=>{
+  const k=(e.key||"").toLowerCase();
+  if(["f11","f12","escape"].includes(k)){e.preventDefault();return false;}
+  if(k==="f5"||((e.ctrlKey||e.metaKey)&&["r","w","t","n","p","s","u"].includes(k))){e.preventDefault();return false;}
+  if((e.ctrlKey||e.metaKey)&&e.shiftKey&&["i","j","c"].includes(k)){e.preventDefault();return false;}
+});
+document.addEventListener("contextmenu",e=>e.preventDefault());
+document.addEventListener("copy",e=>{if(S.armed&&!S.finished)e.preventDefault();});
+document.addEventListener("cut",e=>{if(S.armed&&!S.finished)e.preventDefault();});
+window.addEventListener("beforeunload",e=>{ if(S.armed&&!S.finished){e.preventDefault();e.returnValue="";} });
+
+/* ═══════════════ 1 · KIRISH ═══════════════ */
+$("gBtn").onclick=()=>{
+  const n=$("gName").value.trim(), c=$("gCode").value.trim();
+  if(n.length<3){ $("gErr").textContent="⚠ To'liq ism va familiyangizni kiriting."; return; }
+  if(!n.includes(" ")){ $("gErr").textContent="⚠ Ism va familiya kerak (masalan: Ali Karimov)."; return; }
+  if(c!==_ENTRY){ $("gErr").textContent="✕ Kirish kodi noto'g'ri."; $("gCode").value=""; return; }
+  S.name=n.replace(/\s+/g," ");
+  S.started=new Date();
+  $("hName").textContent=S.name;
+  $("hAva").textContent=S.name[0].toUpperCase();
+  $("gate").style.display="none";
+  $("hud").style.display="flex";
+  $("stage").classList.remove("nohud");
+  startTimer(); brief();
+};
+$("gName").addEventListener("keydown",e=>{if(e.key==="Enter")$("gCode").focus();});
+$("gCode").addEventListener("keydown",e=>{if(e.key==="Enter")$("gBtn").click();});
+
+/* ═══════════════ 2 · BRIEFING ═══════════════ */
+function brief(){
+  go(0);
+  app().innerHTML=`
+  <div class="fade">
+    <div class="eyebrow">Day 06 · Nazoratli dars</div>
+    <h1 class="t">Salom, ${esc(S.name.split(" ")[0])} 👋</h1>
+    <p class="lead">Bugun siz narsalarni solishtirishni o'rganasiz: <b>taller than</b>, <b>the tallest</b>, <b>more expensive</b> va <b>better / the best</b>. O'qituvchi kerak emas — ilova sizni bosqichma-bosqich olib boradi.</p>
+
+    <div class="card" style="margin-top:20px"><div class="rail2"></div>
+      <div class="eyebrow">Dars tuzilishi</div>
+      <div class="rule-row"><div class="rk">1 · Test</div><div><b>Dastlabki test — 40 savol.</b> <span class="uz">Darajangizni o'lchaymiz. Hozircha javoblar ko'rsatilmaydi.</span></div></div>
+      <div class="rule-row"><div class="rk">2 · Dars</div><div><b>To'liq qo'llanma — 4 modul.</b> <span class="uz">Qoida, misol, belgi so'zlar va ko'p uchraydigan xatolar.</span></div></div>
+      <div class="rule-row"><div class="rk">3 · Mashq</div><div><b>80 ta topshiriq.</b> <span class="uz">Har bir javobdan keyin darhol izoh olasiz.</span></div></div>
+      <div class="rule-row"><div class="rk">4 · Test</div><div><b>Yakuniy test — 40 savol.</b> <span class="uz">Qancha o'sganingizni ko'rasiz.</span></div></div>
+      <div class="rule-row"><div class="rk">5 · Natija</div><div><b>Hisobot.</b> <span class="uz">Ball, o'sish foizi, qoidabuzarliklar va xatolar tahlili.</span></div></div>
+    </div>
+
+    <div class="card" style="border-color:rgba(255,90,95,.3)">
+      <div class="eyebrow" style="color:var(--bad)">⚠ Nazorat qoidalari — diqqat bilan o'qing</div>
+      <ul class="rules">
+        <li data-i="01">Dars <b>to'liq ekran (fullscreen)</b> rejimida o'tadi.</li>
+        <li data-i="02">To'liq ekrandan chiqish, boshqa oynaga o'tish yoki ilovani kichiklashtirish — <b style="color:var(--bad)">qoidabuzarlik</b> sifatida yoziladi.</li>
+        <li data-i="03">Har bir qoidabuzarlikdan keyin <b>60 soniya</b> ichida <b>reaktivatsiya kodi</b>ni kiritishingiz kerak.</li>
+        <li data-i="04">Kod kiritilmasa — dars avtomatik yakunlanadi va natija shu holatda saqlanadi.</li>
+        <li data-i="05">Barcha qoidabuzarliklar yakuniy hisobotda ko'rsatiladi.</li>
+      </ul>
+      <div class="btn-row">
+        <button class="btn" id="bStart">To'liq ekranda boshlash →</button>
+        <span class="tiny">Tayyor bo'lganingizda bosing. Vaqt allaqachon ketmoqda ⏱</span>
+      </div>
+    </div>
+  </div>`;
+  const fsOK=!!(document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen);
+  if(!fsOK){
+    $("bStart").insertAdjacentHTML("afterend",
+      `<div class="fb no" style="margin-top:12px;width:100%">\u26A0 <b>Bu brauzer to'liq ekran rejimini qo'llab-quvvatlamaydi</b> (odatda iPhone/iPad Safari).
+       <span class="uz">Nazorat to'liq ishlashi uchun kompyuter yoki Android Chrome brauzeridan foydalaning.</span>
+       Boshqa oynaga o'tish baribir qoidabuzarlik sifatida yoziladi.</div>`);
+  }
+  $("bStart").onclick=()=>{ arm(); startQuiz("pre"); };
+}
+
+/* ═══════════════ 3 · TEST YURITUVCHI ═══════════════ */
+function startQuiz(kind){
+  const st=S[kind]; st.i=0; st.ans=[];
+  go(kind==="pre"?1:4);
+  renderQ(kind);
+}
+function bank(kind){ return kind==="pre"?PRE:POST; }
+
+function renderQ(kind){
+  const B=bank(kind), st=S[kind], q=B[st.i], sel=st.ans[st.i];
+  const K=["A","B","C"];
+  app().innerHTML=`
+  <div class="fade">
+    <div class="qhead">
+      <div>
+        <div class="eyebrow" style="margin-bottom:4px">${kind==="pre"?"Dastlabki test · Diagnostika":"Yakuniy test · Baholash"}</div>
+        <div class="qcount">${st.i+1}<span>/${B.length}</span></div>
+      </div>
+      <div class="tiny">${kind==="pre"
+        ?"Javoblar test oxirida tahlil qilinadi."
+        :"Bu test yakuniy ballingizni belgilaydi."}</div>
+    </div>
+    <div class="bar"><i style="width:${(st.i)/B.length*100}%"></i></div>
+
+    <div class="card"><div class="rail2"></div>
+      <div class="qtext">${esc(q.q).replace(/_{2,}/g,'<span class="blank">______</span>')}</div>
+      <div class="uzline"><b>UZ</b><div>${q.uz.replace(/_{2,}/g,"______")}</div></div>
+      <div class="opts" id="opts">
+        ${q.o.map((o,i)=>`<div class="opt ${sel&&sel.pick===i?"sel":""}" data-i="${i}">
+           <div class="opt-k">${K[i]}</div><div class="opt-t">${esc(o)}</div></div>`).join("")}
+      </div>
+      <div class="btn-row">
+        <button class="btn ${kind==="pre"?"":"c"}" id="qNext" ${sel?"":"disabled"}>
+          ${st.i===B.length-1?"Testni yakunlash ✓":"Keyingi savol →"}</button>
+        <span class="tiny">Tezkor tugmalar: <kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd> — javob tanlash, <kbd>Enter</kbd> — keyingi savol.</span>
+      </div>
+    </div>
+  </div>`;
+  [...document.querySelectorAll("#opts .opt")].forEach(el=>{
+    el.onclick=()=>{
+      const i=+el.dataset.i;
+      st.ans[st.i]={pick:i, ok:i===q.a};
+      [...document.querySelectorAll("#opts .opt")].forEach(x=>x.classList.remove("sel"));
+      el.classList.add("sel");
+      $("qNext").disabled=false;   /* ball YANGILANMAYDI — nusxa ko'chirishning oldini oladi */
+    };
+  });
+  $("qNext").onclick=()=>{
+    if(!st.ans[st.i])return;
+    hud();   /* ball faqat savoldan chiqqanda yangilanadi */
+    if(st.i===B.length-1){ st.done=true; kind==="pre"?preReport():finish(); }
+    else { st.i++; renderQ(kind); }
+  };
+}
+
+/* ── Tezkor tugmalar: A/B/C javobni tanlaydi, Enter keyingi savolga o'tkazadi ── */
+document.addEventListener("keydown",e=>{
+  if($("lock").classList.contains("on")||$("modal").classList.contains("on"))return;
+  const tag=(e.target&&e.target.tagName)||"";
+  if(tag==="INPUT"||tag==="TEXTAREA")return;
+  const nx=$("qNext"); if(!nx)return;
+  const k=(e.key||"").toLowerCase();
+  if(k==="enter"){ if(!nx.disabled){e.preventDefault();nx.click();} return; }
+  const map={a:0,b:1,c:2,"1":0,"2":1,"3":2};
+  if(k in map){
+    const opts=[...document.querySelectorAll("#opts .opt")];
+    if(opts[map[k]]){e.preventDefault();opts[map[k]].click();}
+  }
+});
+
+/* ═══════════════ 4 · DIAGNOSTIKA HISOBOTI ═══════════════ */
+const FORMS={C:{lab:"comparative",cls:"c"},S:{lab:"superlative",cls:"s"},I:{lab:"noto‘g‘ri shakllar",cls:"i"}};
+const FKEYS=["C","S","I"];
+
+function tally(kind){
+  const B=bank(kind), st=S[kind];
+  let r=0, per={}; FKEYS.forEach(k=>{per[k]={t:0,r:0};});
+  B.forEach((q,i)=>{
+    const ok=st.ans[i]&&st.ans[i].ok;
+    if(ok)r++;
+    if(per[q.t]){per[q.t].t++; if(ok)per[q.t].r++;}
+  });
+  return {right:r,total:B.length,per};
+}
+function weakest(t){
+  let best=null;
+  FKEYS.forEach(k=>{ if(!t.per[k].t)return;
+    const p=pct(t.per[k].r,t.per[k].t);
+    if(best===null||p<best.p)best={k:k,p:p};
+  });
+  return best?FORMS[best.k].lab:"—";
+}
+function wrongList(kind){
+  const B=bank(kind), st=S[kind], out=[];
+  B.forEach((q,i)=>{ if(!(st.ans[i]&&st.ans[i].ok))
+    out.push({n:i+1,q:q.q,pick:st.ans[i]?q.o[st.ans[i].pick]:"—",right:q.o[q.a],w:q.w,t:q.t}); });
+  return out;
+}
+function reviewHTML(kind){
+  const wl=wrongList(kind);
+  if(!wl.length)return `<div class="fb ok"><b>Barcha javoblar to'g'ri.</b> <span class="uz">Ajoyib natija!</span></div>`;
+  return `<div class="rev"><table class="tbl">
+    <tr><th>#</th><th>Savol</th><th>Sizning javobingiz</th><th>To'g'ri javob</th><th>Izoh</th></tr>
+    ${wl.map(x=>{const f=FORMS[x.t]||{lab:"—",cls:"m"};return `<tr>
+      <td style="font-family:var(--mono);color:var(--dim)">${x.n}</td>
+      <td>${esc(x.q)}<div style="margin-top:4px"><span class="tag ${f.cls}">${f.lab.toUpperCase()}</span></div></td>
+      <td><span class="pill no">${esc(x.pick)}</span></td>
+      <td><span class="pill ok">${esc(x.right)}</span></td>
+      <td class="tiny">${esc(x.w)}</td></tr>`}).join("")}
+  </table></div>`;
+}
+
+function preReport(){
+  go(2);
+  const t=tally("pre"), p=pct(t.right,t.total);
+  const weak = weakest(t);
+  app().innerHTML=`
+  <div class="fade">
+    <div class="eyebrow">Bosqich 1 yakunlandi</div>
+    <h1 class="t">Dastlabki natijangiz</h1>
+    <p class="lead"><span class="uz">Bu faqat boshlang'ich nuqta — dars va mashqdan keyin yakuniy test bo'ladi.</span></p>
+
+    <div class="card" style="margin-top:18px"><div class="rail2"></div>
+      <div class="gauge">
+        <div class="ring" style="--p:${p}"><i>${p}%</i></div>
+        <div style="flex:1;min-width:220px">
+          <div class="grid4" style="grid-template-columns:1fr 1fr">
+            <div class="stat"><div class="k">To'g'ri javob</div><div class="v" style="color:var(--ok)">${t.right}<span style="font-size:15px;color:var(--dim)">/${t.total}</span></div></div>
+            <div class="stat"><div class="k">Xato</div><div class="v" style="color:var(--bad)">${t.total-t.right}</div></div>
+          </div>
+          <div class="grid3" style="margin-top:11px">
+            ${FKEYS.map(k=>`<div class="stat"><div class="k">${FORMS[k].lab}</div>
+              <div class="v" style="color:var(--${k});font-size:24px">${t.per[k].r}/${t.per[k].t}</div>
+              <div class="s">${pct(t.per[k].r,t.per[k].t)}%</div></div>`).join("")}
+          </div>
+        </div>
+      </div>
+      <div class="fb" style="margin-top:16px"><b>Zaif tomoningiz:</b> ${weak}. <span class="uz">Darsda shu qismga alohida e'tibor bering.</span></div>
+    </div>
+
+    <div class="card">
+      <h3 class="t">Xatolaringiz tahlili</h3>
+      <p class="tiny" style="margin-bottom:12px"><span class="uz">Darsni boshlashdan oldin shu jadvalni ko'zdan kechiring.</span></p>
+      ${reviewHTML("pre")}
+      <div class="btn-row"><button class="btn c" id="toLesson">Darsni boshlash →</button></div>
+    </div>
+  </div>`;
+  $("toLesson").onclick=()=>lesson(0);
+}
+
+/* ═══════════════ 5 · DARS ═══════════════ */
+function lesson(m){
+  go(2); S.learn.m=m;
+  const M=LESSON[m];
+  app().innerHTML=`
+  <div class="fade">
+    <div class="mod-nav">${LESSON.map((x,i)=>
+      `<div class="mod-pill ${i===m?"on":""} ${S.learn.done[i]?"done":""}" data-m="${i}">${S.learn.done[i]?"✓ ":""}${x.pill}</div>`).join("")}</div>
+
+    <div class="card ${FORMS[M.tag]?"tint-"+FORMS[M.tag].cls:""}"><div class="rail2"></div>
+      <span class="tag ${FORMS[M.tag]?FORMS[M.tag].cls:"m"}">
+        ${M.tag==="C"?'<span class="dot"></span>comparative':M.tag==="S"?'<span class="pulse"></span>superlative':M.tag==="I"?'<span class="spark"></span>noto‘g‘ri shakllar':"Barchasi"}</span>
+      <h1 class="t" style="margin:12px 0 2px">${M.title}</h1>
+      <p class="lead" style="margin-bottom:16px">${M.sub}</p>
+      <div class="les">${M.html}</div>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">Tekshiruv · ${M.checks.length} savol</div>
+      <h3 class="t" style="margin-bottom:14px">Tushundingizmi?</h3>
+      <div id="checks"></div>
+      <div class="btn-row">
+        <button class="btn" id="mNext" disabled>${m===LESSON.length-1?"Mashqqa o'tish →":"Keyingi modul →"}</button>
+        <span class="tiny" id="mHint">Davom etish uchun ikkala savolga ham javob bering.</span>
+      </div>
+    </div>
+  </div>`;
+
+  [...document.querySelectorAll(".mod-pill")].forEach(p=>{ p.onclick=()=>lesson(+p.dataset.m); });
+
+  const box=$("checks");
+  box.innerHTML=M.checks.map((c,ci)=>`
+    <div class="pitem">
+      <div class="pq"><span class="n">${ci+1}</span>${esc(c.q).replace(/_{2,}/g,'<span class="blank">____</span>')}</div>
+      <div class="pchoice" data-c="${ci}">
+        ${c.o.map((o,i)=>`<div class="pc" data-i="${i}"><span class="k">${"ABC"[i]}</span>${esc(o)}</div>`).join("")}
+      </div>
+      <div id="cf-${ci}"></div>
+    </div>`).join("");
+
+  const key=m; if(!S.learn.checks[key])S.learn.checks[key]=[];
+  if(S.learn.done[m]){ $("mNext").disabled=false; $("mHint").textContent="Modul tugadi \u2713"; }
+  [...document.querySelectorAll(".pchoice")].forEach(grp=>{
+    const ci=+grp.dataset.c, c=M.checks[ci];
+    [...grp.children].forEach(el=>{
+      el.onclick=()=>{
+        const i=+el.dataset.i, ok=i===c.a;
+        [...grp.children].forEach(x=>{x.classList.add("lock");
+          if(+x.dataset.i===c.a)x.classList.add("right");});
+        if(!ok)el.classList.add("wrong");
+        $("cf-"+ci).innerHTML=`<div class="fb ${ok?"ok":"no"}">
+          ${ok?"✅ <b>To'g'ri!</b> ":"❌ <b>To'g'ri javob:</b> "+esc(c.o[c.a])+" — "}${esc(c.w)}</div>`;
+        S.learn.checks[key][ci]={pick:i,ok:ok};
+        if(S.learn.checks[key].filter(x=>x!==undefined).length===M.checks.length){
+          S.learn.done[m]=true; $("mNext").disabled=false;
+          $("mHint").textContent="Modul tugadi ✓";
+        }
+      };
+    });
+  });
+
+  (S.learn.checks[key]||[]).forEach((rec,ci)=>{
+    if(!rec)return;
+    const grp=document.querySelector('.pchoice[data-c="'+ci+'"]');
+    if(grp&&grp.children[rec.pick])grp.children[rec.pick].click();
+  });
+
+  $("mNext").onclick=()=>{
+    if(m===LESSON.length-1)practice(0);
+    else lesson(m+1);
+  };
+}
+
+/* ═══════════════ 6 · MASHQ ═══════════════ */
+function flatParts(){
+  const out=[];
+  PRACTICE.forEach(ws=>ws.parts.forEach(p=>out.push({ws:ws.name,wsuz:ws.uz,...p})));
+  return out;
+}
+function practice(pi){
+  go(3); S.prac.pi=pi;
+  const parts=flatParts(), P=parts[pi];
+  app().innerHTML=`
+  <div class="fade">
+    <div class="qhead">
+      <div>
+        <div class="eyebrow" style="margin-bottom:4px">${P.ws} · ${pi+1}/${parts.length}</div>
+        <h2 class="t" style="margin:0">${esc(P.t)}</h2>
+        <p class="tiny">${esc(P.uz)}</p>
+      </div>
+      <div class="tiny">Mashq balli: <b id="pScore" style="color:var(--ok)">${S.prac.right}</b>/<span id="pTot">${S.prac.total}</span></div>
+    </div>
+    <div class="bar"><i style="width:${pi/parts.length*100}%"></i></div>
+    <div class="card"><div class="rail2"></div><div id="pitems"></div>
+      <div class="btn-row">
+        <button class="btn c" id="pNext" disabled>${pi===parts.length-1?"Yakuniy testga o'tish →":"Keyingi qism →"}</button>
+        <span class="tiny" id="pHint">Barcha topshiriqni bajaring.</span>
+      </div>
+    </div>
+  </div>`;
+
+  const host=$("pitems");
+  host.innerHTML=P.items.map((it,ii)=>{
+    const uid=pi+"-"+ii;
+    if(it.k==="choice"){
+      return `<div class="pitem"><div class="pq"><span class="n">${it.n}</span>${esc(it.q)}</div>
+        <div class="pchoice" data-u="${uid}">${it.o.map((o,i)=>
+          `<div class="pc" data-i="${i}"><span class="k">${"abc"[i]})</span>${esc(o)}</div>`).join("")}</div>
+        <div id="fb-${uid}"></div></div>`;
+    }
+    if(it.k==="fix"){
+      return `<div class="pitem"><div class="pq"><span class="n">${it.n}</span>
+        <span style="color:var(--bad);text-decoration:line-through rgba(255,90,95,.5)">${esc(it.q)}</span></div>
+        <div class="tiny">To'g'ri gapni to'liq yozing:</div>
+        <div class="ansrow">
+          <input class="inp" id="in-${uid}" placeholder="To'g'rilangan gapni yozing…" autocomplete="off" spellcheck="false">
+          <button class="btn sm ghost" data-u="${uid}" data-act="check">Tekshirish</button>
+          <button class="btn sm ghost" data-u="${uid}" data-act="show">Javobni ko'rish</button>
+        </div><div id="fb-${uid}"></div></div>`;
+    }
+    return `<div class="pitem"><div class="pq"><span class="n">${it.n}</span>${
+      esc(it.q).replace(/_{2,}/g,'<span class="blank">______</span>')} ${it.cue?`<span class="cue">${esc(it.cue)}</span>`:""}</div>
+      <div class="ansrow">
+        <input class="inp" id="in-${uid}" placeholder="Javobingiz…" autocomplete="off" spellcheck="false">
+        <button class="btn sm ghost" data-u="${uid}" data-act="check">Tekshirish</button>
+        <button class="btn sm ghost" data-u="${uid}" data-act="show">Javobni ko'rish</button>
+      </div><div id="fb-${uid}"></div></div>`;
+  }).join("");
+
+  function settle(uid,ii,ok,shown){
+    if(S.prac.res[uid]!==undefined)return;
+    S.prac.res[uid]=ok; S.prac.total++; if(ok)S.prac.right++;
+    $("pScore").textContent=S.prac.right; $("pTot").textContent=S.prac.total; hud();
+    const answered=P.items.filter((_,i)=>S.prac.res[pi+"-"+i]!==undefined).length;
+    if(answered===P.items.length){ $("pNext").disabled=false; $("pHint").textContent="Qism tugadi ✓"; }
+  }
+
+  [...host.querySelectorAll(".pchoice")].forEach(grp=>{
+    const uid=grp.dataset.u, ii=+uid.split("-")[1], it=P.items[ii];
+    [...grp.children].forEach(el=>{
+      el.onclick=()=>{
+        const i=+el.dataset.i, ok=i===it.a;
+        [...grp.children].forEach(x=>{x.classList.add("lock"); if(+x.dataset.i===it.a)x.classList.add("right");});
+        if(!ok)el.classList.add("wrong");
+        $("fb-"+uid).innerHTML=`<div class="fb ${ok?"ok":"no"}">${ok?"✅ <b>To'g'ri!</b> ":"❌ <b>To'g'ri javob:</b> "+esc(it.o[it.a])+" — "}${esc(it.w)}</div>`;
+        settle(uid,ii,ok);
+      };
+    });
+  });
+
+  [...host.querySelectorAll("[data-act]")].forEach(btn=>{
+    btn.onclick=()=>{
+      const uid=btn.dataset.u, ii=+uid.split("-")[1], it=P.items[ii];
+      const inp=$("in-"+uid), fb=$("fb-"+uid);
+      if(btn.dataset.act==="show"){
+        inp.classList.remove("ok"); inp.classList.add("no"); inp.disabled=true;
+        fb.innerHTML=`<div class="fb no">👁 <b>To'g'ri javob:</b> ${esc(it.ans[0])} — ${esc(it.w)}</div>`;
+        settle(uid,ii,false,true); return;
+      }
+      const v=inp.value.trim();
+      if(!v){ fb.innerHTML=`<div class="fb no">Avval javobingizni yozing.</div>`; return; }
+      const ok=matchItem(v,it);
+      if(ok){
+        inp.classList.add("ok"); inp.disabled=true;
+        fb.innerHTML=`<div class="fb ok">✅ <b>To'g'ri!</b> ${esc(it.w)}</div>`;
+        settle(uid,ii,true);
+      } else {
+        const first=S.prac.tried[uid]===undefined;
+        S.prac.tried[uid]=(S.prac.tried[uid]||0)+1;
+        inp.classList.add("no");
+        if(first){
+          fb.innerHTML=`<div class="fb no">❌ Hali to'g'ri emas. <span class="uz">Yana bir bor urinib ko'ring</span> — belgi so'zga qarang.</div>`;
+        } else {
+          inp.disabled=true;
+          fb.innerHTML=`<div class="fb no">❌ <b>To'g'ri javob:</b> ${esc(it.ans[0])} — ${esc(it.w)}</div>`;
+          settle(uid,ii,false);
+        }
+      }
+    };
+  });
+  [...host.querySelectorAll("input.inp")].forEach(inp=>{
+    inp.addEventListener("keydown",e=>{
+      if(e.key==="Enter"){ const u=inp.id.slice(3);
+        host.querySelector(`[data-u="${u}"][data-act="check"]`).click(); }
+    });
+  });
+
+  $("pNext").onclick=()=>{
+    const parts=flatParts();
+    if(pi===parts.length-1) startQuiz("post");
+    else practice(pi+1);
+  };
+}
+
+/* ═══════════════ 7 · YAKUNIY HISOBOT ═══════════════ */
+function band(p){
+  if(p>=90)return{g:"A+",t:"A'lo",c:"var(--ok)",m:"Mavzuni to'liq egallagansiz. Keyingi kunga o'tishingiz mumkin."};
+  if(p>=80)return{g:"A",t:"Yaxshi",c:"var(--ok)",m:"Kuchli natija. Faqat bir-ikki nuqtani takrorlang."};
+  if(p>=70)return{g:"B",t:"Qoniqarli",c:"var(--warn)",m:"Asosini bilasiz. Xatolar jadvalini qayta o'qing."};
+  if(p>=55)return{g:"C",t:"Ishlash kerak",c:"var(--S)",m:"Dars modullarini yana bir marta o'qib chiqing."};
+  return{g:"D",t:"Takrorlash shart",c:"var(--bad)",m:"Darsni boshidan qayta bosqichma-bosqich o'ting."};
+}
+function finish(){
+  S.finished=true; S.armed=false; clearInterval(S.timer); go(5);
+  const pre=tally("pre"), post=tally("post");
+  const prP=pct(pre.right,pre.total), poP=pct(post.right,post.total);
+  const delta=poP-prP, b=band(poP);
+  const pracP=pct(S.prac.right,S.prac.total||1);
+  const mods=S.learn.done.filter(Boolean).length;
+
+  app().innerHTML=`
+  <div class="fade">
+    ${S.terminated?`<div class="card" style="border-color:rgba(255,90,95,.4);background:var(--bad-soft)">
+      <h3 class="t" style="color:var(--bad)">⛔ Dars nazorat qoidasi buzilgani sababli avtomatik yakunlandi</h3>
+      <p class="tiny">Reaktivatsiya kodi 60 soniya ichida kiritilmadi. Natija shu holatda qayd etildi.</p></div>`:""}
+
+    <div class="eyebrow">Day 06 · Yakuniy hisobot</div>
+    <h1 class="t">${esc(S.name)}</h1>
+    <p class="lead">Comparatives &amp; Superlatives · ${S.started?S.started.toLocaleDateString("uz-UZ"):""} · ${fmt(S.secs)} davom etdi</p>
+
+    <div class="card" style="margin-top:18px"><div class="rail2"></div>
+      <div class="gauge">
+        <div class="ring" style="--p:${poP}"><i style="color:${b.c}">${b.g}</i></div>
+        <div style="flex:1;min-width:240px">
+          <h2 class="t" style="color:${b.c};margin-bottom:4px">${b.t} — ${poP}%</h2>
+          <p class="lead" style="font-size:14px">${b.m}</p>
+          <div class="fb" style="margin-top:12px">
+            <b>O'sish:</b> ${prP}% → ${poP}%
+            <span style="color:${delta>=0?"var(--ok)":"var(--bad)"};font-weight:700"> (${delta>=0?"+":""}${delta}%)</span>
+            ${delta>0?" <span class='uz'>— dars samara berdi 👏</span>":delta===0?" <span class='uz'>— natija o'zgarmadi</span>":" <span class='uz'>— e'tiborsizlik bo'lgan, qayta ko'rib chiqing</span>"}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid4">
+      <div class="stat"><div class="k">Dastlabki test</div><div class="v">${pre.right}<span style="font-size:14px;color:var(--dim)">/40</span></div><div class="s">${prP}%</div></div>
+      <div class="stat"><div class="k">Yakuniy test</div><div class="v" style="color:var(--ok)">${post.right}<span style="font-size:14px;color:var(--dim)">/40</span></div><div class="s">${poP}%</div></div>
+      <div class="stat"><div class="k">Mashq</div><div class="v" style="color:var(--C)">${S.prac.right}<span style="font-size:14px;color:var(--dim)">/${S.prac.total}</span></div><div class="s">${pracP}% birinchi urinishda</div></div>
+      <div class="stat"><div class="k">Qoidabuzarlik</div><div class="v" style="color:${S.violations?"var(--bad)":"var(--ok)"}">${S.violations}</div><div class="s">${S.violations?"hisobotga yozildi":"toza sessiya ✓"}</div></div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h3 class="t">Bo'limlar bo'yicha</h3>
+      <table class="tbl">
+        <tr><th>Turkum</th><th>Dastlabki test</th><th>Yakuniy test</th><th>Holat</th></tr>
+        ${FKEYS.map(k=>`<tr>
+          <td><span class="tag ${FORMS[k].cls}">${FORMS[k].lab}</span></td>
+          <td>${pre.per[k].r}/${pre.per[k].t} (${pct(pre.per[k].r,pre.per[k].t)}%)</td>
+          <td>${post.per[k].r}/${post.per[k].t} (${pct(post.per[k].r,post.per[k].t)}%)</td>
+          <td>${pct(post.per[k].r,post.per[k].t)>=80?'<span class="pill ok">Mustahkam</span>':'<span class="pill no">Takrorlash</span>'}</td>
+        </tr>`).join("")}
+      </table>
+      <p class="tiny" style="margin-top:10px">Dars modullari: <b>${mods}/4</b> tugatilgan · Umumiy to'g'ri javoblar: <b>${totalScore()}</b></p>
+    </div>
+
+    <div class="card">
+      <h3 class="t">Nazorat jurnali</h3>
+      ${S.vlog.length?`<table class="tbl">
+        <tr><th>#</th><th>Vaqt</th><th>Bosqich</th><th>Sabab</th></tr>
+        ${S.vlog.map(v=>`<tr><td style="font-family:var(--mono)">${v.n}</td><td style="font-family:var(--mono)">${v.t}</td><td>${v.st}</td><td style="color:var(--bad)">${esc(v.r)}</td></tr>`).join("")}
+      </table>`:`<div class="fb ok">✅ <b>Hech qanday qoidabuzarlik qayd etilmadi.</b> <span class="uz">Dars to'liq nazorat qoidalariga rioya qilgan holda o'tildi.</span></div>`}
+    </div>
+
+    <div class="card">
+      <h3 class="t">Yakuniy testdagi xatolar</h3>
+      <p class="tiny" style="margin-bottom:12px"><span class="uz">Ertangi darsdan oldin shu jadvalni qayta o'qing.</span></p>
+      ${reviewHTML("post")}
+    </div>
+
+    <div class="card noprint">
+      <h3 class="t">Natijani saqlash</h3>
+      <p class="tiny"><span class="uz">Hisobotni PDF qilib saqlang yoki matnini nusxalab o'qituvchingizga yuboring.</span></p>
+      <div class="btn-row">
+        <button class="btn" id="rPrint">📄 PDF / Chop etish</button>
+        <button class="btn ghost" id="rCopy">📋 Xulosani nusxalash</button>
+        <button class="btn ghost" id="rExit">Chiqish</button>
+      </div>
+    </div>
+  </div>`;
+
+  $("rPrint").onclick=()=>window.print();
+  $("rCopy").onclick=async()=>{
+    const txt=
+`GRAMMAR BOOTCAMP — DAY 06
+Comparatives & Superlatives
+O'quvchi: ${S.name}
+Sana: ${S.started?S.started.toLocaleString("uz-UZ"):""}
+Davomiyligi: ${fmt(S.secs)}
+--------------------------------
+Dastlabki test : ${pre.right}/40 (${prP}%)
+Yakuniy test   : ${post.right}/40 (${poP}%)
+O'sish         : ${delta>=0?"+":""}${delta}%
+Mashq          : ${S.prac.right}/${S.prac.total} (${pracP}%)
+Dars modullari : ${mods}/4
+Baho           : ${b.g} — ${b.t}
+Qoidabuzarlik  : ${S.violations}${S.terminated?" (avtomatik yakunlangan)":""}
+${S.vlog.map(v=>`  · #${v.n} ${v.t} — ${v.st} — ${v.r}`).join("\n")}`;
+    try{ await navigator.clipboard.writeText(txt); $("rCopy").textContent="✓ Nusxalandi"; }
+    catch(e){ $("rCopy").textContent="Nusxalab bo'lmadi"; }
+  };
+  $("rExit").onclick=()=>{
+    if(document.exitFullscreen)document.exitFullscreen().catch(()=>{});
+    $("modalBox").innerHTML=`<div style="font-size:40px;margin-bottom:10px">👋</div>
+      <h2 class="t">Rahmat, ${esc(S.name.split(" ")[0])}!</h2>
+      <p class="lead" style="margin:0 auto 14px">Day 06 yakunlandi. <span class="uz">Ertaga Day 07 — Modals: can, could, must, should.</span></p>
+      <button class="btn ghost" onclick="document.getElementById('modal').classList.remove('on')">Yopish</button>`;
+    $("modal").classList.add("on");
+  };
+  hud();
+}
+
+
+/* ═══════════════ JAVOB VARIANTLARINI ARALASHTIRISH ═══════════════
+   Har bir o'quvchi ilovani ochganda variantlar qayta aralashtiriladi.
+   To'g'ri javob A/B/C harflari orasida teng taqsimlanadi va ketma-ket
+   ikkitadan ortiq bir xil harf chiqmaydi — shuning uchun javobni
+   harf bo'yicha taxmin qilib bo'lmaydi va qo'shnisidan ko'chira olmaydi. */
+function _rnd(n){ return Math.floor(Math.random()*n); }
+function _shuffleArr(a){ for(let i=a.length-1;i>0;i--){const j=_rnd(i+1);[a[i],a[j]]=[a[j],a[i]];} return a; }
+
+function shuffleOptions(list){
+  const n=list.length;
+  if(!n) return;
+  /* 1) to'g'ri javob uchun muvozanatli harflar ketma-ketligi */
+  const target=[]; for(let i=0;i<n;i++) target.push(i%3);
+  _shuffleArr(target);
+  /* 2) uchta bir xil harf ketma-ket kelib qolsa — almashtiramiz */
+  for(let pass=0;pass<4;pass++){
+    for(let i=2;i<n;i++){
+      if(target[i]===target[i-1] && target[i]===target[i-2]){
+        for(let k=0;k<n;k++){
+          if(target[k]===target[i]) continue;
+          const okHere = (k<1||target[k-1]!==target[i]) && (k+1>=n||target[k+1]!==target[i]);
+          const okThere= (i<1||target[i-1]!==target[k]) && (i+1>=n||target[i+1]!==target[k]);
+          if(okHere&&okThere){ const t=target[i]; target[i]=target[k]; target[k]=t; break; }
+        }
+      }
+    }
+  }
+  /* 3) har bir savolda to'g'ri javobni belgilangan o'ringa qo'yamiz */
+  list.forEach((q,i)=>{
+    if(!q||!q.o||q.o.length<2||typeof q.a!=="number") return;
+    const correct=q.o[q.a];
+    const others=_shuffleArr(q.o.filter((_,k)=>k!==q.a));
+    const pos=Math.min(target[i], q.o.length-1);
+    const out=[]; let oi=0;
+    for(let k=0;k<q.o.length;k++) out.push(k===pos?correct:others[oi++]);
+    q.o=out; q.a=pos;
+  });
+}
+
+function shuffleEverything(){
+  shuffleOptions(PRE);
+  shuffleOptions(POST);
+  /* dars ichidagi tekshiruv savollari */
+  const checks=[]; LESSON.forEach(m=>m.checks.forEach(c=>checks.push(c)));
+  shuffleOptions(checks);
+  /* mashqdagi variantli topshiriqlar */
+  const pcs=[]; PRACTICE.forEach(ws=>ws.parts.forEach(p=>p.items.forEach(it=>{ if(it.k==="choice") pcs.push(it); })));
+  shuffleOptions(pcs);
+}
+
+/* ═══════════════ BOSHLASH ═══════════════ */
+shuffleEverything();   /* variantlar sessiya boshida BIR MARTA aralashtiriladi */
+drawRail();
+setTheme("dark");
+setTimeout(()=>$("gName").focus(),350);
+</script>
+</body>
+</html>
